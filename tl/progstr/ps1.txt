@@ -1,0 +1,2436 @@
+# from the PS1 game (same Japanese). "-" = a name: tools/namedict.py shows it in English
+# A9
+A9:020e58a4	Ignores
+A9:020e58a9	Low
+A9:020e58ae	High
+A9:020e58b3	Utmost
+A9:020e58b8	None
+A9:020e58bd	Ninja
+A9:020e58c2	Tea
+A9:020e58c7	Sword
+A9:020e58cc	Monk
+A9:020e5910	None
+A9:020e5915	Attack
+A9:020e591a	Organise
+A9:020e591f	Supply
+A9:020e5924	Pursue
+A9:020e5929	Split
+A9:020e592e	Hinder
+A9:020e5933	Cultivate
+A9:020e5938	Build Town
+A9:020e593d	Build Village
+A9:020e5942	Smithy
+A9:020e5947	Goods
+A9:020e594c	Free Market
+A9:020e5951	Levee
+A9:020e5956	Castle
+A9:020e595b	Repair
+A9:020e5960	Road
+A9:020e5965	Demolish
+A9:020e596a	Incite
+A9:020e596f	Rebellion
+A9:020e5974	Gossip
+A9:020e5979	Sway
+A9:020e597e	Slay
+A9:020e5983	Ploy
+A9:020e5988	Ally
+A9:020e598d	Wed
+A9:020e5992	Annex
+A9:020e5997	Parley
+A9:020e599c	Tribute
+A9:020e59a1	Break
+A9:020e59a6	Aid
+A9:020e59ab	Title
+A9:020e59b0	Imp. Permit
+A9:020e59b5	Punish
+A9:020e59ba	Outlaw
+A9:020e59bf	Pardon
+A9:020e59c4	Recomm.
+A9:020e59c9	Gift
+A9:020e59ce	Smear
+A9:020e59d3	Move
+A9:020e59d8	Return
+A9:020e59dd	Corps
+A9:020e59e2	Develop
+A9:020e59e7	Build
+A9:020e59ec	Diplo.
+A9:020e59f1	Court
+A9:020e59f6	Spy
+A9:020e59fb	Move
+A9:020e5a00	Delegate
+A9:020e5a05	Daimyo
+A9:020e5a0a	Recruit
+A9:020e5a0f	Trade
+A9:020e5a14	Betroth
+A9:020e5a19	Adopt
+A9:020e5a1e	Retired
+A9:020e5a23	Reward
+A9:020e5a28	Info
+A9:020e5a2d	Ally
+A9:020e5a32	Prest.
+A9:020ea5bc	Capt. %s
+A9:020ea5c8	Captain
+A9:02132570	M
+A9:02132574	Ladies
+A9:02132578	Gld
+A9:0213257c	Family
+A9:02132580	Given
+A9:02132584	F
+A9:02132588	Apt.
+A9:02132590	Dead
+A9:02132598	Serv.
+A9:021325a0	Tea
+A9:021325a8	Volley
+A9:021325b0	Chrg
+A9:021325b8	Cmp.
+A9:021325c0	Hrs.
+A9:021325c8	Yoke
+A9:021325d0	Can.
+A9:021325d8	Circle
+A9:021325e0	Daimyo
+A9:021325e8	Rattle
+A9:021325f8	Sr. Elder
+A9:02132600	Elder
+A9:02132608	Algo
+A9:02132610	Commander
+A9:02132618	Fame
+A9:02132620	Kin
+A9:02132628	Castle
+A9:02132630	CMD
+A9:02132638	Farm
+A9:02132640	Arrow
+A9:02132648	Moon
+A9:02132650	Geese
+A9:02132658	Crane
+A9:02132660	Rice
+A9:02132668	Duty
+A9:02132670	Build
+A9:02132678	Ninja
+A9:02132680	Indep.
+A9:02132688	Scale
+A9:02132690	Sword
+A9:02132698	Title
+A9:021326a0	Monk
+A9:021326a8	POL
+A9:021326b0	WAR
+A9:021326b8	Life
+A9:021326c0	Snake
+A9:021326c8	M. Guns
+A9:021326d0	Guns
+A9:021326d8	Pots
+A9:021326e0	Sex
+A9:021326e8	Merit
+A9:021326f0	Uprising
+A9:021326f8	Action
+A9:02132700	Unit
+A9:02132708	Rebel
+A9:02132710	Kin
+A9:02132718	Age
+A9:02132720	Navy
+A9:02132728	Retired
+A9:02132730	Loyal
+A9:02132738	Aim
+A9:02132740	Ronin
+A9:02132748	Diplo.
+A9:02132750	Recr.
+A9:02132758	Status
+A9:02132760	Comm.
+A9:02132768	Inf.
+A9:02132770	Speech
+A9:02132778	Incite
+A9:02132780	Cav.
+A9:02132788	INT
+A9:02132790	Calling
+A9:02132798	Troops
+A9:021327a0	Escort
+A9:021327a8	Lk. Cav.
+A9:021327b0	Lk. Guns
+A9:021327b8	Ironclad
+A9:021327c0	C-in-C
+A9:021327c8	Start
+A9:021327d0	End
+A9:021327d8	In Unit
+A9:021327e0	General
+A9:021327e8	Captain
+A9:021327f0	Name
+A9:021327f8	Face No.
+A9:02132800	Not of Age
+A9:02132808	Unborn
+A9:02132810	Father ID
+A9:02132818	Joined
+A9:02132820	Ikko
+A9:02132828	Target
+A9:02132830	Born
+A9:02132838	Move
+A9:02132840	Daimyo ID
+A9:02132848	Likes Inf.
+A9:02132850	Forms
+A9:02132858	DW Data
+A9:02132864	Ninja (Item)
+A9:02132870	Tea (Item)
+A9:0213287c	Swd. (Item)
+A9:02132888	Monk (Item)
+A9:02132894	Ninja (Skill)
+A9:021328a0	Tea (Skill)
+A9:021328ac	Swd. (Skill)
+A9:021328b8	Monk (Skill)
+A9:021328c4	Views
+A9:021328dc	Outlook
+A9:021328e8	Christianity
+A9:021328f4	Farming XP
+A9:02132900	Comm. XP
+A9:0213290c	Building XP
+A9:02132918	Military XP
+A9:02132924	Dom. Cnt
+A9:02132930	Dom. Unit
+A9:0213293c	Corps Unit
+A9:02132948	Birth Parent
+A9:02132954	Daimyo
+A9:02132960	Unit
+A9:0213296c	Corps
+A9:02132978	Domestic
+A9:02132984	Max Duty
+A9:02132990	Task
+A9:0213299c	Kyoto Drive
+A9:021329a8	Incite Clan
+A9:021329b4	Defect To
+A9:021329dc	Lord
+A9:02132a0c	Crane
+A9:02132a11	Scale
+A9:02132a16	Geese
+A9:02132a1b	Moon
+A9:02132a20	Yoke
+A9:02132a25	Snake
+A9:02132a2a	Arrow
+A9:02132a2f	Circle
+A9:02132e70	has retired
+A9:02132e80	has passed away
+A9:02132e90	Yamashina 
+A9:02132e98	Tokitsugu
+A9:02132ea4	Castle
+A9:02132ea8	Corps Unit
+A9:02132eb8	Domestic Unit
+A9:02132ec8	Coords
+A9:02133410	-
+A9:02133414	-
+A9:02133418	-
+A9:0213341c	-
+A9:0213342c	-
+A9:02133434	-
+A9:0213343c	-
+A9:02133444	-
+A9:0213344c	-
+A9:02133454	-
+A9:0213345c	-
+A9:02133464	-
+A9:0213346c	-
+A9:02133474	-
+A9:0213347c	-
+A9:02133484	-
+A9:0213348c	-
+A9:02133494	-
+A9:0213349c	-
+A9:021334a4	-
+A9:021334ac	Aki
+A9:021334b4	-
+A9:021334bc	-
+A9:021334c4	-
+A9:021334cc	-
+A9:021334d4	-
+A9:021334dc	-
+A9:021334e4	-
+A9:021334ec	-
+A9:021334f4	-
+A9:021334fc	-
+A9:02133504	-
+A9:0213350c	-
+A9:02133514	-
+A9:0213351c	-
+A9:02133524	-
+A9:0213352c	-
+A9:02133534	-
+A9:0213353c	-
+A9:02133544	Forts
+A9:0213354c	-
+A9:02133554	-
+A9:0213355c	-
+A9:02133564	-
+A9:0213356c	-
+A9:02133574	-
+A9:0213357c	-
+A9:02133584	-
+A9:0213358c	-
+A9:02133594	-
+A9:0213359c	-
+A9:021335a4	-
+A9:021335ac	-
+A9:021335b4	Owner
+A9:021335bc	Main
+A9:021335c4	-
+A9:021335cc	-
+A9:021335d4	-
+A9:021335dc	-
+A9:021335e4	-
+A9:021335ec	-
+A9:021335f4	-
+A9:021335fc	-
+A9:02133604	-
+A9:0213360c	-
+A9:02133614	-
+A9:0213361c	-
+A9:02133624	Snow
+A9:0213362c	-
+A9:02133634	-
+A9:0213363c	-
+A9:02133644	-
+A9:0213364c	-
+A9:02133654	-
+A9:0213365c	-
+A9:02133664	-
+A9:0213366c	-
+A9:02133674	-
+A9:0213367c	-
+A9:02133684	-
+A9:0213368c	-
+A9:02133694	-
+A9:0213369c	-
+A9:021336a4	-
+A9:021336ac	-
+A9:021336b4	-
+A9:021336bc	-
+A9:021336c4	-
+A9:021336cc	-
+A9:021336d4	-
+A9:021336dc	-
+A9:021336e4	-
+A9:021336ec	-
+A9:021336f4	Uprising
+A9:021336fc	-
+A9:02133704	-
+A9:0213370c	-
+A9:02133714	-
+A9:0213371c	-
+A9:02133724	-
+A9:0213372c	-
+A9:02133734	-
+A9:0213373c	-
+A9:02133744	-
+A9:0213374c	-
+A9:02133754	-
+A9:0213375c	-
+A9:02133764	-
+A9:0213376c	-
+A9:02133774	-
+A9:0213377c	-
+A9:02133784	-
+A9:0213378c	Province
+A9:02133794	-
+A9:0213379c	-
+A9:021337a4	-
+A9:021337ac	-
+A9:021337b4	-
+A9:021337bc	-
+A9:021337c4	-
+A9:021337cc	-
+A9:021337d4	-
+A9:021337dc	-
+A9:021337e4	-
+A9:021337ec	-
+A9:021337f4	-
+A9:021337fc	Nagahama
+A9:02133804	-
+A9:0213380c	-
+A9:02133814	-
+A9:0213381c	-
+A9:02133824	-
+A9:0213382c	-
+A9:02133834	-
+A9:0213383c	-
+A9:02133844	-
+A9:0213384c	-
+A9:02133854	-
+A9:0213385c	-
+A9:02133864	-
+A9:0213386c	-
+A9:02133874	-
+A9:0213387c	-
+A9:02133884	-
+A9:0213388c	-
+A9:02133894	-
+A9:0213389c	-
+A9:021338a4	-
+A9:021338ac	-
+A9:021338b4	-
+A9:021338bc	-
+A9:021338c4	-
+A9:021338cc	-
+A9:021338d4	-
+A9:021338dc	-
+A9:021338e4	-
+A9:021338ec	Nagashino
+A9:021338f4	-
+A9:021338fc	-
+A9:02133904	-
+A9:0213390c	-
+A9:02133914	-
+A9:0213391c	-
+A9:02133924	-
+A9:0213392c	-
+A9:02133934	-
+A9:0213393c	-
+A9:02133944	-
+A9:0213394c	-
+A9:02133954	-
+A9:0213395c	-
+A9:02133964	DW Data
+A9:0213396c	-
+A9:02133974	-
+A9:0213397c	-
+A9:02133984	Snow Rate
+A9:0213398c	Prov. No.
+A9:02133994	-
+A9:0213399c	-
+A9:021339a4	-
+A9:021339ac	Daishoji
+A9:021339b4	-
+A9:021339bc	-
+A9:021339c4	Speciality
+A9:021339cc	-
+A9:021339d4	-
+A9:021339dc	-
+A9:021339e4	-
+A9:021339ec	-
+A9:021339f4	-
+A9:021339fc	-
+A9:02133a04	-
+A9:02133a0c	-
+A9:02133a14	-
+A9:02133a1c	-
+A9:02133a24	-
+A9:02133a2c	-
+A9:02133a34	-
+A9:02133a3c	-
+A9:02133a44	-
+A9:02133a4c	-
+A9:02133a54	-
+A9:02133a5c	-
+A9:02133a64	Konodai
+A9:02133a6c	-
+A9:02133a74	-
+A9:02133a7c	-
+A9:02133a84	-
+A9:02133a8c	-
+A9:02133a94	-
+A9:02133a9c	-
+A9:02133aa4	-
+A9:02133aac	-
+A9:02133ab4	-
+A9:02133abc	-
+A9:02133ac4	-
+A9:02133acc	-
+A9:02133ad4	-
+A9:02133adc	-
+A9:02133ae4	-
+A9:02133aec	-
+A9:02133af4	-
+A9:02133afc	-
+A9:02133b04	-
+A9:02133b0c	-
+A9:02133b14	-
+A9:02133b1c	-
+A9:02133b24	Spec. Income
+A9:02133b30	Harvest
+A9:02133b3c	Rice Growth
+A9:02133b48	Rice Price
+A9:02133b54	Horse Supply
+A9:02133b60	Horse Growth
+A9:02133b6c	Horse Price
+A9:02133b78	Gun Supply
+A9:02133b84	Gun Growth
+A9:02133b90	Gun Price
+A9:02133b9c	-
+A9:02133ba8	-
+A9:02133bb4	-
+A9:02133bc0	-
+A9:02133bcc	Rice Supply
+A9:02134b10	Blight
+A9:02134b18	Good Crop
+A9:02134b20	Famine
+A9:02134be4	Cannon
+A9:02134bec	Horses
+A9:02134bf4	Guns
+A9:02134bfc	Ofcr.
+A9:02134c04	Gold
+A9:02134c0c	Castles
+A9:02134c14	Troops
+A9:02134c1c	Ally
+A9:02134c24	Recomm.
+A9:02134c2c	Imp. Letter
+A9:02134c34	Base
+A9:02134c3c	Post
+A9:02134c44	Title
+A9:02134c4c	Amity
+A9:02134c54	Outlaw
+A9:02134c5c	Punish
+A9:02134c64	Rice
+A9:02134c6c	Provinces
+A9:02134c74	Daimyo
+A9:02134c7c	Court
+A9:02134c84	Wed
+A9:02134c8c	Prest.
+A9:02134c94	DW Data
+A9:02134c9c	Aid To
+A9:02134ca4	Aid From
+A9:02134cac	Crest No.
+A9:02134cb4	Player
+A9:02134cc0	Clan
+A9:02134ccc	Hostile Clan
+A9:02134cd8	Gold Income
+A9:02134ce4	Gold Expense
+A9:02134cf0	Rice Balance
+A9:02134cfc	Daimyo Title
+A9:02134d08	Rice Income
+A9:02134d14	Rice Expense
+A9:02134d20	Gold Balance
+A9:02134d38	Daimyo
+A9:021350e4	Female
+A9:021350e8	Family
+A9:021350f4	Father
+A9:021350fc	Male
+A9:02135100	Husband
+A9:02135104	Given
+A9:02135114	Algo
+A9:0213511c	Sex
+A9:02135124	Volley
+A9:0213512c	Name
+A9:02135134	Moon
+A9:0213513c	Speech
+A9:02135144	Title
+A9:02135154	Circle
+A9:0213515c	Merit
+A9:02135164	Status
+A9:0213516c	Rebellion
+A9:02135174	M. Guns
+A9:02135184	CMD
+A9:0213518c	Compat.
+A9:02135194	Married
+A9:0213519c	Cav.
+A9:021351a4	Kin
+A9:021351ac	Scale
+A9:021351b4	Guns
+A9:021351bc	Yoke
+A9:021351c4	Sena
+A9:021351cc	POL
+A9:021351d4	Service
+A9:021351dc	WAR
+A9:021351e4	Duty
+A9:021351ec	Calling
+A9:021351f4	Inf.
+A9:021351fc	Incite
+A9:02135204	Arrow
+A9:0213520c	Snake
+A9:0213521c	Kin
+A9:02135224	Geese
+A9:02135234	Crane
+A9:0213523c	Lifespan
+A9:02135244	Fire Pot
+A9:0213524c	INT
+A9:02135254	Charge
+A9:02135264	Famous
+A9:02135274	Navy
+A9:0213527c	Age
+A9:02135284	Born
+A9:0213528c	DW Data
+A9:021352a4	Face No.
+A9:021352ac	Castle
+A9:021352b4	Loyal
+A9:021352bc	Acted
+A9:021352c4	Daimyo ID
+A9:021352cc	Likes Inf.
+A9:021352d4	Likes Cav.
+A9:021352dc	In Unit
+A9:021352e4	Likes Guns
+A9:021352ec	Is Ninja
+A9:021352f4	Is Tea M.
+A9:021352fc	Is Swords.
+A9:02135304	Is Monk
+A9:0213530c	Tea M. (Item)
+A9:02135318	Swords. (Item)
+A9:02135324	Monk (Item)
+A9:02135330	Ninja (Skill)
+A9:0213533c	Tea M. (Skill)
+A9:02135348	Swords. (Skill)
+A9:02135354	Monk (Skill)
+A9:02135360	Daimyo
+A9:0213536c	Views
+A9:02135378	Outlook
+A9:02135384	Farming XP
+A9:0213539c	Commerce XP
+A9:021353a8	Building XP
+A9:021353b4	Defector
+A9:021353c0	Military XP
+A9:021353cc	Dom. Counter
+A9:021353d8	Army Unit
+A9:021353e4	Domestic Unit
+A9:021353f0	Ninja (Item)
+A9:021353fc	Christianity
+A9:021355ac	Hawk
+A9:021355b0	Price
+A9:021355b8	Effect
+A9:021355c0	Abacus
+A9:021355c8	Cav.
+A9:021355d0	Lifespan
+A9:021355d8	Guns
+A9:021355e0	Blade
+A9:021355e8	Painting
+A9:021355f0	Horse
+A9:021355f8	POL
+A9:02135600	Go Board
+A9:02135608	Medical Book
+A9:02135610	Navy
+A9:02135618	Map
+A9:02135620	Instrument
+A9:02135628	Wreck
+A9:02135630	Nanban
+A9:02135638	Inf.
+A9:02135640	Pistol
+A9:02135648	Incense Wood
+A9:02135650	WAR
+A9:02135658	Skills
+A9:02135660	Type
+A9:02135668	Tobacco
+A9:02135670	Grade
+A9:02135678	Unit
+A9:02135680	Calling
+A9:02135688	CMD
+A9:02135690	INT
+A9:02135698	Stats
+A9:021356a0	Building Book
+A9:021356a8	DW Data
+A9:021356b0	Imported Book
+A9:021356b8	Treasure
+A9:021356c0	Literature Book
+A9:021356c8	Buddhism Book
+A9:021356d8	Karuta
+A9:021356e0	Matchlock
+A9:021356e8	Ninja Book
+A9:021356f0	Arms
+A9:021356f8	Sword Book
+A9:02135700	Shogi Board
+A9:02135708	Gunnery Book
+A9:02135710	Strategy Book
+A9:02135718	Compass
+A9:02135720	Navy Book
+A9:02135728	Learning Book
+A9:02135730	Cross
+A9:02135738	Farming Book
+A9:02135740	Commerce Book
+A9:02135748	Movement
+A9:02135750	Telescope
+A9:02135758	Special
+A9:02135764	Apt. Effect
+A9:02135770	War Chronicle
+A9:0213577c	Tea Ware
+A9:02135788	Ranged
+A9:02135794	Owner
+A9:021357a0	Nanban Clock
+A9:021357ac	CG No.
+A9:021357b8	Shorter life
+A9:021357e0	Raises prestige
+A9:021357f0	Raises max Duty
+A9:02135804	Favours Christianity
+A9:0213581c	Corps moves farther
+A9:02135834	Always escapes battle
+A9:0213584c	All formations usable
+A9:02135891	Comm.
+A9:02135896	Build
+A9:0213589b	Diplo.
+A9:021358a0	Recruit
+A9:021358a5	Volley
+A9:021358aa	Charge
+A9:021358af	M. Guns
+A9:021358b4	Fire Pot
+A9:021358bc	Gr. %d
+A9:021359c1	Sr. 8th Lower
+A9:021359ca	Sr. 8th Upper
+A9:021359d3	Jr. 7th Lower
+A9:021359dc	Jr. 7th Upper
+A9:021359e5	Sr. 7th Lower
+A9:021359ee	Sr. 7th Upper
+A9:021359f7	Jr. 6th Lower
+A9:02135a00	Jr. 6th Upper
+A9:02135a09	Sr. 6th Lower
+A9:02135a12	Sr. 6th Upper
+A9:02135a1b	Jr. 5th Lower
+A9:02135a24	Jr. 5th Upper
+A9:02135a2d	Sr. 5th Lower
+A9:02135a36	Sr. 5th Upper
+A9:02135a3f	Jr. 4th Lower
+A9:02135a48	Sr. 4th Lower
+A9:02135a51	Sr. 4th Upper
+A9:02135a5a	Jr. 3rd Rank
+A9:02135a63	Sr. 3rd Rank
+A9:02135a6c	Jr. 2nd Rank
+A9:02135a75	Sr. 2nd Rank
+A9:02135a7e	Jr. 1st Rank
+A9:02135a87	Sr. 1st Rank
+A9:02136ed0	All
+A9:021370ac	Cattle
+A9:021370b0	Pears
+A9:021370b4	Lacquer
+A9:021370b8	Temple
+A9:021370bc	Lake
+A9:021370c0	Field
+A9:021370c4	Sake
+A9:021370c8	Salt
+A9:021370cc	Vinegar
+A9:021370d0	Tea
+A9:021370d4	Oil
+A9:021370d8	Purple Dye
+A9:021370dc	Port
+A9:021370e0	Melons
+A9:021370e4	Sea
+A9:021370e8	River
+A9:021370ec	Taro
+A9:021370f0	Koji
+A9:02137100	Moribe
+A9:02137108	Mt. Daisen
+A9:02137110	Sulphur
+A9:02137118	Mt. Haku
+A9:02137120	Bridge 1
+A9:02137128	Mountains
+A9:02137130	Yanagare
+A9:02137138	White Cloth
+A9:02137140	Nakaumi
+A9:02137148	Cotton
+A9:02137150	Timber
+A9:02137158	Marsh
+A9:02137160	Mimikawa
+A9:02137168	Itsukushima
+A9:02137170	Nagashino
+A9:02137178	Soy Sauce
+A9:02137180	Candles
+A9:02137188	River 9
+A9:02137190	Beach
+A9:02137198	Kitaura
+A9:021371a0	Nagahama
+A9:021371a8	Forts
+A9:021371b0	River Mouth
+A9:021371b8	Grapes
+A9:021371c0	Mt. Yone
+A9:021371c8	Plains
+A9:021371d0	River 5
+A9:021371d8	Mt. Tsurugi
+A9:021371e0	Mt. Gassan
+A9:021371e8	Radishes
+A9:021371f0	Free Market
+A9:021371f8	Kyoto
+A9:02137200	Main
+A9:02137208	Hakata
+A9:02137210	Mandarins
+A9:02137218	River 6
+A9:02137220	Osakabe
+A9:02137228	Mt. Hijiri
+A9:02137230	Swords
+A9:02137238	River 7
+A9:02137240	Anegawa
+A9:02137248	River 8
+A9:02137250	Mt. Hiruzen
+A9:02137258	Hills
+A9:02137260	Bridge 2
+A9:02137268	Eguchi
+A9:02137270	River 4
+A9:02137278	River 2
+A9:02137280	Road
+A9:02137288	Watarigawa
+A9:02137290	Mt. Kanmuri
+A9:02137298	Mt. Katamuki
+A9:021372a0	Somen
+A9:021372a8	Mt. Tate
+A9:021372b0	Levee
+A9:021372b8	River 3
+A9:021372c0	Natto
+A9:021372c8	River 1
+A9:021372d0	Mt. Osore
+A9:021372d8	Sakurajima
+A9:021372e0	Mt. Arafune
+A9:021372e8	Saikagawa
+A9:021372f0	Road 4
+A9:021372f8	Road 3
+A9:02137300	Mt. Ena
+A9:02137308	Road 5
+A9:02137310	Yasugawa
+A9:02137318	Mt. Aso
+A9:02137320	Kizakibaru
+A9:02137328	Mt. Bandai
+A9:02137330	Mt. Asama
+A9:02137338	Perilla
+A9:02137340	Mt. Hiba
+A9:02137348	Konodai
+A9:02137350	Mt. Asa
+A9:02137358	Kumeda
+A9:02137360	Silk
+A9:02137368	Mt. Arakawa
+A9:02137370	Town Lv1
+A9:02137378	Town Lv2
+A9:02137380	Mt. Iwate
+A9:02137388	Mt. Jinkichi
+A9:02137390	Town Lv3
+A9:02137398	Mt. Ikoma
+A9:021373a0	Mt. Iide
+A9:021373a8	Mt. Ibuki
+A9:021373b0	Shiojiri Pass
+A9:021373b8	Mt. Hodaka
+A9:021373c0	Farm Tools
+A9:021373c8	Mt. Kaimon
+A9:021373d0	Mt. Heike
+A9:021373d8	Mt. Hashikami
+A9:021373e0	Mt. Hakuba
+A9:021373e8	Mt. Hakone
+A9:021373f0	Road 8
+A9:021373f8	Road 7
+A9:02137400	Road 6
+A9:02137408	Mt. Yari
+A9:02137410	Kawanakajima
+A9:02137418	Mt. Chokai
+A9:02137420	Road 2
+A9:02137428	Road 1
+A9:02137430	Mt. Arakai
+A9:02137438	Mt. Amagi
+A9:02137440	Mt. Akaishi
+A9:02137448	Mimase Pass
+A9:02137450	Tadenawate
+A9:02137458	Mt. Kinpoku
+A9:02137460	Mt. Kinka
+A9:02137468	Village Lv1
+A9:02137470	Village Lv2
+A9:02137478	Mt. Kongo
+A9:02137480	Village Lv3
+A9:02137488	Mt. Kunimi
+A9:02137490	Mt. Kurikoma
+A9:02137498	Mt. Akagi
+A9:021374a0	Mt. Asahi
+A9:021374a8	Mt. Fuji
+A9:021374b0	Mt. Mahiru
+A9:021374b8	Mt. Mimuro
+A9:021374c0	Mt. Myogi
+A9:021374c8	Mt. Myoko
+A9:021374d0	Mt. Naeba
+A9:021374d8	Speciality
+A9:021374e0	Battlefield
+A9:021374e8	Mt. Norikura
+A9:021374f0	Horse Pasture
+A9:021374f8	Mt. Ontake
+A9:02137500	Mt. Oe
+A9:02137508	Mt. Okue
+A9:02137510	Gold Mine 1
+A9:02137518	Tedorigawa
+A9:02137520	Gold Mine 2
+A9:02137528	Mt. Oto
+A9:02137530	Gold Mine 3
+A9:02137538	Nagamorihara
+A9:02137540	Mt. Rokko
+A9:02137548	Mt. Ryozen
+A9:02137550	Mt. Sanbe
+A9:02137558	Sasagamine
+A9:02137560	Mt. Sefuri
+A9:02137568	Azuchi Castle
+A9:02137570	Mt. Senjo
+A9:02137578	Osaka Castle
+A9:02137580	Mt. Shiomi
+A9:02137588	Mt. Sobo
+A9:02137590	Uedahara
+A9:02137598	Mt. Ogi
+A9:021375a0	Lake Hamana
+A9:021375a8	Levee 1
+A9:021375b0	Mt. Taihei
+A9:021375b8	Mt. Taishaku
+A9:021375c0	Mt. Omine
+A9:021375c8	Mt. Takahara
+A9:021375d0	Levee 2
+A9:021375d8	Okehazama
+A9:021375e0	Mt. Takami
+A9:021375e8	Mt. Tanigawa
+A9:021375f0	Levee 3
+A9:021375f8	Mt. Nasu
+A9:02137600	Mt. Nantai
+A9:02137608	Mt. Tanzawa
+A9:02137610	Levee 4
+A9:02137618	Mt. Togakushi
+A9:02137620	Mt. Minobu
+A9:02137628	Mt. Tsukuba
+A9:02137630	Levee 5
+A9:02137638	Mt. Unzen
+A9:02137640	Mt. Kyo
+A9:02137648	Mt. Ushimawari
+A9:02137650	Levee 6
+A9:02137658	Mt. Kumoso
+A9:02137660	Mt. Koya
+A9:02137668	Ozawahara
+A9:02137670	Mt. Yamizo
+A9:02137678	Mt. Kirishima
+A9:02137680	Mt. Kinpu
+A9:02137688	Yatsugatake
+A9:02137690	Levee 7
+A9:02137698	Mt. Katsuragi
+A9:021376a0	Mt. Yoshino
+A9:021376a8	Levee 8
+A9:021376b0	Azukizaka
+A9:021376b8	Mt. Zao
+A9:021376c0	Mt. Koma
+A9:021376c8	Levee 9
+A9:021376d0	Daishoji
+A9:021376d8	Mt. Iwaki
+A9:021376e0	Mt. Ishizuchi
+A9:021376e8	Oshikibata
+A9:021376f0	Mt. Iimori
+A9:021376f8	Lake Aoki
+A9:02137700	Mt. Ichifusa
+A9:02137708	Lake Ashi
+A9:02137710	Mt. Hyonosen
+A9:02137718	Lake Biwa
+A9:02137720	Mt. Hotaka
+A9:02137728	Hachirogata
+A9:02137730	Mt. Hiuchi
+A9:02137738	Lake Ikeda
+A9:02137740	Mt. Hiko
+A9:02137748	River 10
+A9:02137750	Kasumigaura
+A9:02137758	Gongenyama
+A9:02137760	River 11
+A9:02137768	River 12
+A9:02137770	Mt. Haruna
+A9:02137778	Lake Shinji
+A9:02137780	Lake Suwa
+A9:02137788	Lake Tazawa
+A9:02137790	Road 9
+A9:02137798	Hachimantai
+A9:021377a0	Mt. Shirane
+A9:021377a8	River 13
+A9:021377b0	River 14
+A9:021377b8	Mt. Futago
+A9:021377c8	Mt. Daibosatsu
+A9:021377d4	Mt. Daimonji
+A9:021377e0	Mt. Gomadan
+A9:021377ec	Mt. Hakkoda
+A9:021377f8	Road 10
+A9:02137804	Road 11
+A9:02137810	Mt. Hayachine
+A9:0213781c	Seibagahara
+A9:02137828	Mt. Horaiji
+A9:02137834	Paddy Lv1
+A9:02137840	Paddy Lv2
+A9:0213784c	Paddy Lv3
+A9:02137858	Mikatagahara
+A9:02137864	Gold Mine Lv1
+A9:02137870	Gold Mine Lv2
+A9:0213787c	Gold Mine Lv3
+A9:02137888	Mt. Kobushi
+A9:02137894	Mt. Mikagura
+A9:021378a0	Mt. Nogo-Haku
+A9:021378ac	Odaigahara
+A9:021378b8	Mt. Otakine
+A9:021378c4	Mt. Osorakan
+A9:021378d0	Main Castle Lv1
+A9:021378dc	Main Castle Lv2
+A9:021378e8	Main Castle Lv3
+A9:021378f4	Mt. Shaka
+A9:02137900	Odawara Castle
+A9:0213790c	Mt. Suga
+A9:02137918	Levee 10
+A9:02137924	Palace
+A9:02137930	Levee 11
+A9:0213793c	Levee 12
+A9:02137948	Levee 13
+A9:02137954	Lake Inawashiro
+A9:02137960	Levee 14
+A9:0213796c	Lake Ogawara
+A9:02137978	Lake Towada
+A9:02137984	Iidagawara
+A9:02137990	Gunsmith Village
+A9:0213799c	Cannot build on this terrain.
+A9:021387dc	No villages on sea, mountains or ports.
+A9:021387fc	Cannot build on a castle.
+A9:02138814	There is already a free market.
+A9:0213882c	Free markets need plains.
+A9:0213884c	There is already a gunsmith village.
+A9:02138868	Gunsmith villages need plains.
+A9:0213888c	Not next to a castle: cannot repair.
+A9:021388b4	Battlefields cannot be demolished.
+A9:021388cc	There is nothing to demolish.
+A9:021388e8	Province data is corrupted.
+A9:02138900	No more castles can be built in this province.
+A9:02138920	Cannot build in another castle's domain.
+A9:02138944	Castles need plains or hills.
+A9:02138968	A castle's domain cannot cross a province border.
+A9:02138994	A road cannot be built here.
+A9:021389b4	No bridge can be built next to a bridge.
+A9:021389d4	There is already a road here.
+A9:021389ec	Roads need plains, hills or a river.
+A9:02138a18	There is already a speciality here.
+A9:02138a30	Specialities need plains or hills.
+A9:02138a58	Villages need plains or hills.
+A9:02138a7c	The level cannot be raised further.
+A9:02138aa0	No roads on sea, mountains or ports.
+A9:02138ac0	No flood control on sea, mountains or ports.
+A9:02138ae0	Flood control is already done.
+A9:02138af4	Flood control needs a river.
+A9:02138b10	No fields on sea, mountains or ports.
+A9:02138b30	Paddies need a river nearby.
+A9:02138b54	No fields next to a river.
+A9:02138b78	Fields need plains or hills.
+A9:02138b9c	There is already a field here.
+A9:02138bbc	No paddies on sea, mountains or ports.
+A9:02138bdc	The level cannot be raised further.
+A9:02138c00	Paddies need plains or marsh.
+A9:02138d1c	OK
+A9:02138ffc	Cancel
+A9:02139004	Yes
+A9:02139008	No
+A9:0213900c	Load
+A9:02139014	New
+A9:02139198	No units.
+A9:021391b0	No princesses.
+A9:021391c0	No officers.
+A9:021391d0	No castles.
+A9:021391e0	Unit
+A9:021391ec	Treasure
+A9:02139218	Next Daimyo
+A9:02139224	Next Officer
+A9:0213a0c8	Male
+A9:0213a0d0	Female
+A9:0213a0d4	Yes
+A9:0213a0d8	No
+A9:0213a11c	Not set
+A9:0213a17c	%d mo.
+A9:0213a184	%dyr
+A9:0213a71c	Trader
+A9:0213a724	Troops
+A9:0213a72c	Can.
+A9:0213a734	Ronin
+A9:0213a73c	Def.
+A9:0213a744	Guns
+A9:0213a74c	Lord
+A9:0213a754	Main
+A9:0213a75c	Rice
+A9:0213a764	Twrs
+A9:0213a76c	Castle
+A9:0213a774	Horses
+A9:0213a77c	Wounded
+A9:0213a784	Empty
+A9:0213a78c	Type
+A9:0213a794	Province
+A9:0213a79c	Officers
+A9:0213a7a4	Idle
+A9:0213a7ac	Units
+A9:0213a7b4	Ironclad
+A9:0213a7bc	DW Data
+A9:0213a7c4	Healed
+A9:0213a7cc	Control
+A9:0213a7dc	Rice Exp.
+A9:0213a7e8	Max Towers
+A9:0213a7f4	Rice Month
+A9:0213a800	Officers In
+A9:0213a80c	Ruler
+A9:0213a818	Troop Cap
+A9:0213a824	Can. Used
+A9:0213a830	Delegation
+A9:0213a83c	Troop Inc.
+A9:0213a848	Gold Bal.
+A9:0213a854	Horse Inc.
+A9:0213a860	Gold Income
+A9:0213a86c	Gold Exp.
+A9:0213a878	Gun Income
+A9:0213a884	Rice Bal.
+A9:0213a890	Rice Income
+A9:0213a954	Unit
+A9:0213a9d0	Aggressive
+A9:0213a9dc	Cautious
+A9:0213a9e8	Works
+A9:0213a9f0	Support
+A9:0213aacc	Fence
+A9:0213aad0	Bows
+A9:0213aad8	Spirit
+A9:0213aae0	Incite
+A9:0213aae8	Mound
+A9:0213aaf0	Circle
+A9:0213aaf8	Arson
+A9:0213ab00	Rider
+A9:0213ab08	Ploy
+A9:0213ab10	Geese
+A9:0213ab18	Retire
+A9:0213ab20	Policy
+A9:0213ab28	Join
+A9:0213ab30	Pikes
+A9:0213ab38	Ruse
+A9:0213ab40	Taunt
+A9:0213ab48	Feud
+A9:0213ab50	Attack
+A9:0213ab58	Hinder
+A9:0213ab60	Scale
+A9:0213ab68	Yoke
+A9:0213ab70	Arrow
+A9:0213ab78	Snake
+A9:0213ab80	None
+A9:0213ab88	Inf.
+A9:0213ab90	Guard
+A9:0213ab98	Rally
+A9:0213aba0	Parley
+A9:0213aba8	Arms
+A9:0213abb0	Climb
+A9:0213abb8	Crane
+A9:0213abc0	Sortie
+A9:0213abc8	Form
+A9:0213abd0	Inspire
+A9:0213abd8	Moon
+A9:0213abe0	Wreck
+A9:0213abe8	Rattle
+A9:0213b1c8	Ofcr.
+A9:0213b1d0	Gold
+A9:0213b1d8	Troops
+A9:0213b1e0	Name
+A9:0213b1e8	Task
+A9:0213b1f0	Province
+A9:0213b1f8	Aim
+A9:0213b200	Develop
+A9:0213b208	Build
+A9:0213b210	Corps
+A9:0213b218	Type
+A9:0213b220	Action
+A9:0213b228	Guns
+A9:0213b230	Coords
+A9:0213b238	Wk
+A9:0213b240	Dir
+A9:0213b248	Horses
+A9:0213b250	Rice
+A9:0213b258	Move
+A9:0213b260	Time Left
+A9:0213b268	DW Data
+A9:0213b270	Escort
+A9:0213b278	Castle
+A9:0213b288	Daimyo
+A9:0213b294	Target Pos.
+A9:0213b2a0	Leader
+A9:0213b2ac	Months
+A9:0213b4f8	Yes
+A9:0213b4fc	No
+A9:0214a2b8	OK
+A9:0214a2c8	Next Topic
+A9:0214b5f4	Back
+A9:0214b60c	Return
+A9:0214b624	Overview
+A9:0214c994	Ungoverned
+A9:0214c99c	Independent
+A9:0214c9b8	Corps
+A9:0214c9c0	Works
+A9:0214c9c8	Build
+A9:0214cb6c	Father
+A9:0214cb70	Family
+A9:0214cb74	Husband
+A9:0214cb78	Given
+A9:0214cb7c	F
+A9:0214cb80	M
+A9:0214cb84	Gld
+A9:0214cb8c	Castle
+A9:0214cb94	Ally
+A9:0214cb9c	Diplo.
+A9:0214cba4	Guns
+A9:0214cbac	Type
+A9:0214cbb4	Base
+A9:0214cbbc	Lord
+A9:0214cbc4	Scale
+A9:0214cbcc	Price
+A9:0214cbd4	Name
+A9:0214cbdc	Wed
+A9:0214cbe4	Volley
+A9:0214cbec	Dir
+A9:0214cbf4	Stats
+A9:0214cbfc	Navy
+A9:0214cc04	Status
+A9:0214cc0c	POL
+A9:0214cc14	Cmp.
+A9:0214cc1c	Tea
+A9:0214cc24	Owner
+A9:0214cc2c	Rice
+A9:0214cc34	Grade
+A9:0214cc3c	Details
+A9:0214cc44	WAR
+A9:0214cc4c	Prov.
+A9:0214cc54	Kin
+A9:0214cc5c	Moon
+A9:0214cc6c	Cav.
+A9:0214cc74	Ninja
+A9:0214cc7c	Geese
+A9:0214cc84	Forts
+A9:0214cc8c	Pots
+A9:0214cc94	Back
+A9:0214cca4	Farm
+A9:0214ccac	Arrow
+A9:0214ccb4	Rank
+A9:0214ccbc	All
+A9:0214ccc4	CMD
+A9:0214cccc	Castle
+A9:0214ccd4	Coords
+A9:0214ccdc	Merit
+A9:0214cce4	Recr.
+A9:0214ccec	Build
+A9:0214ccf4	Comm.
+A9:0214ccfc	Skills
+A9:0214cd04	Dead
+A9:0214cd0c	Amity
+A9:0214cd14	Sex
+A9:0214cd1c	Province
+A9:0214cd24	INT
+A9:0214cd2c	Rattle
+A9:0214cd34	Unit
+A9:0214cd3c	OK
+A9:0214cd44	Court
+A9:0214cd4c	Speech
+A9:0214cd54	Snow
+A9:0214cd5c	Ships
+A9:0214cd64	Apt.
+A9:0214cd6c	Cstl.
+A9:0214cd74	Ofcr.
+A9:0214cd7c	Yoke
+A9:0214cd84	Prest.
+A9:0214cd8c	Aim
+A9:0214cd94	Incite
+A9:0214cd9c	Age
+A9:0214cda4	Sword
+A9:0214cdac	Effect
+A9:0214cdb4	Kin
+A9:0214cdbc	Select
+A9:0214cdc4	Duty
+A9:0214cdcc	Province
+A9:0214cdd4	Name
+A9:0214cddc	Ronin
+A9:0214cde4	Cp
+A9:0214cdec	Twrs
+A9:0214cdf4	Horses
+A9:0214cdfc	Title
+A9:0214ce04	MGun
+A9:0214ce0c	Crane
+A9:0214ce14	Rebel
+A9:0214ce1c	Main
+A9:0214ce24	Task
+A9:0214ce2c	Wk
+A9:0214ce34	Action
+A9:0214ce3c	Algo
+A9:0214ce44	Snake
+A9:0214ce4c	Circle
+A9:0214ce54	Chrg
+A9:0214ce64	Trdr
+A9:0214ce6c	Serv.
+A9:0214ce74	Fame
+A9:0214ce7c	Calling
+A9:0214ce84	Life
+A9:0214ce8c	Can.
+A9:0214ce94	Monk
+A9:0214ce9c	Riot
+A9:0214cea4	Troops
+A9:0214ceac	Loyal
+A9:0214ceb4	Gold
+A9:0214cebc	Def.
+A9:0214cec4	Inf.
+A9:0214ced4	Title
+A9:0214cedc	Officers
+A9:0214cee4	Idle
+A9:0214ceec	Ironclad
+A9:0214cef4	Control
+A9:0214cefc	Snow
+A9:0214cf04	Prov. No.
+A9:0214cf0c	Likes Inf.
+A9:0214cf14	Lk. Guns
+A9:0214cf1c	Empty
+A9:0214cf24	Face No.
+A9:0214cf2c	Units
+A9:0214cf34	DW
+A9:0214cf3c	Province
+A9:0214cf44	Left
+A9:0214cf4c	Castle
+A9:0214cf54	Healed
+A9:0214cf5c	Type
+A9:0214cf64	In Unit
+A9:0214cf6c	Wounded
+A9:0214cf74	Lk. Cav.
+A9:0214cf7c	Aid From
+A9:0214cf84	Level
+A9:0214cf8c	Father ID
+A9:0214cf94	Joined
+A9:0214cf9c	DW
+A9:0214cfa4	Target
+A9:0214cfac	Born
+A9:0214cfb4	Move
+A9:0214cfbc	Forms
+A9:0214cfc4	Troops
+A9:0214cfcc	Aid To
+A9:0214cfd4	Treasure
+A9:0214cfdc	Escort
+A9:0214cfe4	C-in-C
+A9:0214cfec	Speciality
+A9:0214cff4	Start
+A9:0214cffc	Road End
+A9:0214d004	Name
+A9:0214d00c	Daimyo ID
+A9:0214d014	Rice Growth
+A9:0214d020	Special
+A9:0214d02c	Rice Price
+A9:0214d038	Daimyo
+A9:0214d044	Holder
+A9:0214d050	Hrs. Sup.
+A9:0214d05c	Ruler
+A9:0214d068	Hrs. Gr.
+A9:0214d074	Horse Price
+A9:0214d080	Gun Supply
+A9:0214d08c	Gun Growth
+A9:0214d098	Gun Price
+A9:0214d0a4	Gold Bal.
+A9:0214d0b0	Gold Income
+A9:0214d0bc	Incite Clan
+A9:0214d0c8	Gold Exp.
+A9:0214d0d4	Rice Bal.
+A9:0214d0e0	Rice Income
+A9:0214d0ec	Rice Exp.
+A9:0214d0f8	Leader
+A9:0214d104	Tea (Item)
+A9:0214d110	Swd. (Item)
+A9:0214d11c	Monk (Item)
+A9:0214d128	Ninja (Skill)
+A9:0214d134	Tea (Skill)
+A9:0214d140	Rice Month
+A9:0214d14c	Swd. (Skill)
+A9:0214d158	Monk (Skill)
+A9:0214d164	Officers In
+A9:0214d170	Delegation
+A9:0214d17c	Troop Inc.
+A9:0214d188	Views
+A9:0214d194	Horse Inc.
+A9:0214d1a0	Outlook
+A9:0214d1ac	Christianity
+A9:0214d1b8	Gun Income
+A9:0214d1c4	Farming XP
+A9:0214d1d0	Comm. XP
+A9:0214d1dc	Building XP
+A9:0214d1e8	Military XP
+A9:0214d1f4	Target Pos.
+A9:0214d200	Dom. Cnt
+A9:0214d20c	Max Towers
+A9:0214d218	Dom. Unit
+A9:0214d224	Corps Unit
+A9:0214d230	Troop Cap
+A9:0214d23c	Ninja (Item)
+A9:0214d248	Can. Used
+A9:0214d254	Clan
+A9:0214d260	Months
+A9:0214d26c	Birth Parent
+A9:0214d278	Unit
+A9:0214d284	Corps
+A9:0214d290	Domestic
+A9:0214d29c	Max Duty
+A9:0214d2a8	Task
+A9:0214d2b4	Kyoto Drive
+A9:0214d2c0	DW Data
+A9:0214d2cc	Spec. Income
+A9:0214d2d8	Owner
+A9:0214d2e4	Harvest
+A9:0214d2f0	Rice Supply
+A9:0214d2fc	Daimyo
+A9:0214d308	Shog. Post
+A9:0214d314	Defect To
+A9:0214d320	Served Under
+A9:0214d330	Lord
+A9:0214d6d4	Back
+A9:0214d820	Aim
+A9:0214d828	Period 
+A9:0214d858	Ladies
+A9:0214d8ac	Items
+A9:0214d988	%2d months away
+A9:0214e02c	Independent
+A9:0214e038	Ikko
+A9:0214e04c	On %s orders
+A9:0214e064	Main
+A9:0214e06c	Forts
+A9:0214e0a8	Indep.
+A9:0214e0b0	Kin
+A9:0214e0c0	Ronin
+A9:0214e0c8	Yes
+A9:0214e0cc	No
+A9:0214e194	List
+A9:0214e19c	Back
+A9:0214e1a4	Select
+A9:0214e1ac	OK
+A9:0214e3ac	Prest.
+A9:0214e3b8	Provinces
+A9:0214e3c0	Castles
+A9:0214e3c8	Ofcr.
+A9:0214e60c	Provs
+A9:0214e614	To
+A9:0214e61c	From
+A9:0214e62c	In Castle
+A9:0214e634	Away
+A9:0214e6ac	Def.
+A9:0214e6b4	Troops
+A9:0214e6bc	Gold
+A9:0214e6c4	Rice
+A9:0214e6dc	Bio
+A9:0214e6e4	Prest.
+A9:0214e6f4	Stats
+A9:0214e6fc	Back
+A9:0214e704	Views
+A9:0214e70c	Select
+A9:0214e828	OK
+A9:0214e830	Back
+A9:0214e838	Select
+A9:0214ea28	Details
+A9:0214ea30	OK
+A9:0214ea38	Select
+A9:0214ea40	Back
+A9:0214ee24	Aggressive
+A9:0214ee30	Cautious
+A9:0214ee3c	Works
+A9:0214ee48	Support
+A9:0214ee70	All
+A9:0214ee78	Select
+A9:0214ee80	OK
+A9:0214ee90	Back
+A9:0214f8cc	Select
+A9:0214f8d4	OK
+A9:0214f8dc	Back
+A9:0214f8e4	Auto
+A9:0214f8ec	Advice
+A9:0214f8f4	Defeat a Clan
+A9:0214f904	Shogunate & Court
+A9:0214f914	Other
+A9:0214f924	Personnel
+A9:0214f934	Unify Region
+A9:0214f944	Development
+A9:0214f998	Scenario
+A9:0214f9a4	Deadline
+A9:0214f9b0	Period 
+A9:0214fa08	OK
+A9:0214fa10	Back
+A9:0214fa18	Select
+A9:0214fa20	Change
+A9:02150020	Independent
+A9:0215002c	Ikko
+A9:02150034	Indep.
+A9:0215003c	Kin
+A9:0215014c	Provs
+A9:02150150	Castle
+A9:02150154	Typhoon
+A9:0215015c	Blight
+A9:02150164	Famine
+A9:0215016c	Back
+A9:02150174	Ally
+A9:0215017c	Select
+A9:02150184	Good Crop
+A9:02150194	Crest
+A9:021501a4	Map
+A9:021501ac	Snow
+A9:0215158c	Back
+A9:0215159c	Select
+A9:021515a4	Borders
+A9:021515b4	OK
+A9:021515c4	Normal
+A9:021515f0	Text Speed
+A9:021515fc	Domains
+A9:02151608	Own Battles
+A9:02151614	Other Battles
+A9:0215162c	Select
+A9:02151634	Back
+A9:0215163c	OK
+A9:0215183c	Yes
+A9:02151840	No
+A9:02151864	Back
+A9:021518fc	OK
+A9:02151904	To Kyoto
+A9:0215190c	Talkative
+A9:02151914	Normal
+A9:0215191c	Neutral
+A9:02151924	Hostile
+A9:0215192c	Dignified
+A9:02151934	Wary
+A9:0215193c	Rough
+A9:02151944	Open
+A9:0215194c	Noble
+A9:02151954	Taciturn
+A9:0215195c	Polite
+A9:02151964	Cocky
+A9:0215196c	Very Prog.
+A9:02151978	Unify Region
+A9:02151984	Very Cons.
+A9:02151990	Conservative
+A9:0215199c	Progressive
+# 00
+00:0224a2c0	Back
+00:0224a2c8	OK
+00:0224a2d0	Select
+00:0224a2d8	Cancel
+00:0224a3f0	C-in-C 
+00:0224a408	Strat. 
+00:0224a414	Deputy 
+00:0224a41c	Rice 
+00:0224a49c	Supplies
+00:0224a4a8	Join Up
+00:0224a764	Gold
+00:0224a76c	Troops
+00:0224a774	Horses
+00:0224a77c	Guns
+00:0224a960	Unit
+00:0224a968	Troops
+00:0224a970	Cannon
+00:0224a978	Ships
+00:0224ad4c	No officers available.
+00:0224ad88	Reset
+00:0224ad90	Move
+00:0224ad98	Join Up
+00:0224ada0	Go
+00:0224ada8	Change
+00:0224adb0	Lead
+00:0224adb8	Reassign
+# 02
+02:0225fbd0	OK
+02:0225fbd8	Back
+02:0225fbe0	Select
+02:0225fdc4	Back
+02:0225fe5c	OK
+02:0225fe68	Back
+02:0225fe78	Details
+02:0225fe88	OK
+02:0225fe90	Select
+02:0225fe98	All
+02:02260160	Blight
+02:02260168	Good Crop
+02:02260170	Famine
+02:0226052c	Castle
+02:02260530	Provs
+02:02260534	Blight
+02:0226053c	Ally
+02:02260544	Switch
+02:0226054c	Hazards
+02:02260554	Daimyo
+02:0226055c	Typhoon
+02:02260564	Crest
+02:0226056c	Map
+02:02260574	Good Crop
+02:0226057c	Famine
+02:02260584	Snow
+02:02260af8	Make %s your heir?
+02:02260b10	Select
+02:02260b18	OK
+02:02260b20	Back
+02:02260b68	Grant
+02:02260b70	Seize
+02:02260b78	Appoint
+02:02260c30	Back
+02:02260c40	None
+02:02260c4c	Support
+02:02260c58	Aggressive
+02:02260c64	Domestic
+02:02260c70	Cautious
+02:02260eb0	OK
+02:02260ed4	Aim
+02:02260edc	Not set
+02:02260ee4	Sell
+02:02260eec	Back
+02:02260ef4	Buy
+02:02260efc	Select
+02:02260f04	OK
+02:02260f50	Rice
+02:02260f58	Horses
+02:02260f60	Guns
+02:02260f68	Items
+02:02261018	Rate
+02:02261020	Deal
+02:022611fc	Aim
+02:02261204	Period 
+02:02261288	OK
+02:02261290	Back
+02:02261298	Select
+02:02261330	Period 
+02:0226134c	Aim
+02:0226137c	Gold
+# 03
+03:02260dc4	Deputy
+03:02260dcc	Strat.
+03:02260dd4	 Units
+03:02260ddc	Go
+03:02260de4	Sortie
+03:02260dec	Rice
+03:02260dfc	C-in-C
+03:02261074	Choose %2d officers.
+03:02261124	Lord %s, choose a daimyo to ask for aid.
+03:02261170	No more units can be formed: cannot sortie.
+03:022611c4	Capt. %s
+03:022611d0	Captain
+03:022611d8	%s's Prestige\nhas fallen.
+# 05
+05:02290de8	No merchant here.
+05:02290e08	Invalid target castle.
+05:02290e1c	Not your own castle.
+05:02290e34	No officer set.
+05:02290e48	Already acted.
+05:02290ee4	No officer set.
+05:02290ef8	Already acted.
+05:02290f44	Rebellion
+05:02290fdc	Tokitsugu
+05:02290fe8	Outlaw
+05:02291070	Outlaw
+05:02291290	Creation state error.
+05:02291620	Out of memory.
+05:022916fc	Invalid daimyo officer.
+05:02291890	No officers to reward.
+05:02291938	Ask Marriage
+05:02291944	Parley
+05:0229194c	Ask Aid
+05:02291958	Ask Alliance
+05:02291b00	No corps set.
+05:02291b14	Already acted.
+05:02291b2c	No more corps units can be formed.
+05:02291b54	No corps set.
+05:02291b68	Already acted.
+05:02291b80	Invalid target position.
+05:02291b94	Needs two or more officers.
+05:02291bac	Invalid destination.
+05:02291bc0	Cannot transport to its own castle.
+05:02291bdc	Invalid target.
+05:02291bec	No castle is being built there.
+05:02291c08	Cannot hinder an ally's building.
+05:02291d7c	No more castles can be built here.
+05:02291da0	Invalid target position.
+05:02291e74	Cannot work here.
+05:02291e84	Invalid target position.
+05:02291f34	A corps is adjacent: cannot command.
+05:02291f5c	No free adjacent tile.
+05:02291f78	Cannot repair another clan's castle.
+05:02291f98	Defence cannot be raised further.
+05:02291fb8	Not next to a castle.
+05:02291fd0	Invalid target position.
+05:022920f8	No domestic unit set.
+05:02292114	Already acted.
+# 06
+06:02267ec8	Cancel
+06:02267ee0	Back
+06:02267ef0	Select
+06:02267ef8	OK
+06:02267f08	Hayashi Michikatsu
+06:02267f30	Strategy Screen
+06:02267f3c	Imagawa Yoshimoto
+06:02267f48	Matsudaira Motoyasu
+06:02267f60	Battle Screen
+06:02267f6c	Imagawa Ujizane
+06:02267f84	Ishikawa Kazumasa
+06:02267f9c	Okabe Motonobu
+06:02267fb4	Asahina Nobuoki
+06:02267fc0	Hachisuka Masakatsu
+06:0226dfe8	Quit the tutorial?
+# 07
+07:02284390	-
+07:02284434	Asano 
+07:0228443c	Nene
+07:022844f8	-
+07:0228450c	-
+07:022845b0	Kikutei 
+07:022845b8	Harusue
+07:022846cc	Temple 
+07:022846d4	Abbot
+07:02284814	Work Gang 
+07:02284820	Foreman
+07:02284a74	-
+07:02284a7c	-
+07:02284c60	-
+07:02284c68	-
+07:02284e20	Nonaka 
+07:02284e28	Shigemasa
+07:022850d4	-
+07:022850dc	-
+07:022850e4	-
+07:022850ec	-
+07:022852a0	Tenshitsu 
+07:022852a8	Koiku
+07:0228542c	Okabe 
+07:02285434	Mataemon
+07:02285574	Okabe 
+07:0228557c	Mataemon
+07:02285644	-
+07:022856b8	Okabe 
+07:022856c0	Mataemon
+07:022857f8	Luis 
+07:02285804	Frois
+07:02285888	-
+07:022858e8	-
+07:02285908	Takugen 
+07:02285910	Soon
+07:02285a3c	Shokakuin 
+07:02285a44	Gosei
+07:02285b64	Kongo 
+07:02285b6c	Sagami
+07:02285b74	Mt. Hiei 
+07:02285b80	Female
+07:02285d1c	 Soldier
+07:02285e88	Hotta 
+07:02285e90	Doku
+07:02285fd0	Hotta 
+07:02285fd8	Doku
+07:02285fe0	Omaki 
+07:02285fe8	Genta
+07:022863e8	Hattori 
+07:022863f0	Koheita
+07:022863f8	Mori 
+07:02286400	Shinsuke
+07:02286438	Owari 
+07:02286444	Farmer
+07:022866b4	Luis 
+07:022866c0	Frois
+07:02286844	Hotta 
+07:0228684c	Doku
+07:022869a8	Lady 
+07:022869b0	Hirai
+07:02286b38	Nihonmatsu 
+07:02286b44	Troops
+07:02286c6c	Faced with fiercer opposition from\nhis vassals than he expected,\nYoshiharu panicked and fled to Gamo\nSadahide, lord of Hino Castle...
+07:02286db8	-
+07:02286dec	Takenaka 
+07:02286df4	Servant
+07:02286dfc	Saito 
+07:022875dc	Kosai 
+07:022875e4	Yamato-no-kami
+07:022875ec	Saito 
+07:022875f4	Harima-no-kami
+07:022875fc	Taguchi 
+07:02287604	Shinkurodo
+07:0228760c	Tsukumi 
+07:02287614	Mimasaka-no-kami
+# 08
+08:02279828	Francis 
+08:02279830	Xavier
+08:02279a24	Todaiji 
+08:02279a30	Monk
+08:02279bb4	Yamashina 
+08:02279bbc	Tokitsugu
+08:02279cc0	Luis 
+08:02279cc8	Frois
+08:02279e0c	Tsuda 
+08:02279e14	Kenmotsu
+08:02279e1c	Provs
+08:02279e20	Higo
+08:02279e28	 region
+08:02279e30	Harima
+08:02279e38	Chugoku
+08:02279e40	Echizen
+08:02279e48	Dewa
+08:02279e50	Kyushu
+08:02279e58	Kanto
+08:02279e60	Kazusa
+08:02279e68	Kinki
+08:02279e70	Bizen
+08:02279e78	Ueno 
+08:02279e80	Inaba
+08:02279e88	Hitachi
+08:02279e90	Mutsu
+08:02279e98	Satsuma
+08:02279ea0	Tosa
+08:02279ea8	Bungo
+08:02279eb0	Hizen
+08:02279eb8	Chikuzen
+08:02279ec0	Musashi
+08:02279ec8	Awa
+08:02279ed0	Kii
+08:02279ed8	Suo
+08:02279ee0	Aki
+08:02279ee8	Omi
+08:02279ef0	Izumo
+08:02279ef8	Yamashiro
+08:02279f00	Echigo
+08:02279f08	Kaga
+08:02279f10	Shinano
+08:02279f18	Mino
+08:02279f20	Sagami
+08:02279f28	Kai
+08:02279f30	Suruga
+08:02279f38	Totomi
+08:02279f40	Mikawa
+08:02279f48	Owari
+08:02279f50	Settsu
+08:02279f58	Iyo
+08:02279f60	many provinces
+08:0227a0e8	Karasumaru 
+08:0227a0f0	Mitsuhiro
+08:0227a330	Uesugi 
+08:0227a338	Sadazane
+08:0227a448	Hirate 
+08:0227a450	Nagamasa
+08:0227a7ac	Nabeshima 
+08:0227a7b4	Katsushige
+08:0227a85c	-
+08:0227a860	-
+08:0227aa04	Sarutobi 
+08:0227aa0c	Sasuke
+08:0227ae28	-
+08:0227aeb8	Kishu 
+08:0227aec0	Genpaku
+08:0227af78	-
+08:0227b1b4	Takeda 
+08:0227b1bc	Katsuyori
+08:0227b220	Kiyonobu
+# 09
+09:0227c2bc	Kiyonobu
+09:0227c378	Kiyonobu
+09:0227c42c	Tokitsugu
+# 10
+10:02272908	 Retainer
+10:02272964	Tokitsugu
+# 13
+13:022ef18c	No castle set.
+13:022eff64	WAR
+13:022eff6c	INT
+13:022eff74	Status
+13:022eff7c	Trps
+13:022eff84	Unit
+13:022eff8c	Geese
+13:022eff94	Pots
+13:022eff9c	Policy
+13:022effa4	Yoke
+13:022effac	Volley
+13:022effb4	Moon
+13:022effbc	Crane
+13:022effc4	Circle
+13:022effcc	Action
+13:022effd4	Scale
+13:022effdc	Arrow
+13:022effe4	Ninja
+13:022effec	Build
+13:022efff4	Duty
+13:022efffc	M. Guns
+13:022f0004	Chrg
+13:022f000c	CMD
+13:022f0014	Snake
+13:022f001c	Can.
+13:022f0024	Navy
+13:022f002c	Guns
+13:022f0034	Cav.
+13:022f003c	Inf.
+13:022f0044	POL
+13:022f004c	Ironclad
+13:022f0054	Name
+13:022f005c	Daimyo
+13:022f047c	C-in-C
+13:022f0484	Deputy
+13:022f048c	Strat.
+13:022f0494	Rice
+13:022f049c	Regular
+13:022f04a4	Yes
+13:022f04a8	No
+13:022f04b0	Pikes
+13:022f04b8	Bows
+13:022f04bc	Sekibune
+13:022f04c4	Atakebune
+13:022f04cc	Attack
+13:022f04d4	Def.
+13:022f04dc	Retire
+13:022f04e4	Join
+13:022f3ba4	Fence
+13:022f3ba8	Mound
+13:022f40d0	River
+13:022f40d4	Fence
+13:022f40d8	Woods
+13:022f40dc	Moat
+13:022f40e0	Vil
+13:022f40e4	Field
+13:022f40e8	Sea
+13:022f40f0	Town
+13:022f40f8	Forest
+13:022f4124	Mound
+13:022f4134	Marsh
+13:022f413c	Paddy
+13:022f4210	Rider
+13:022f4238	Nin
+13:022f4240	Can
+13:022f4248	Ironclad
+13:022f4284	Crane
+13:022f428a	Scale
+13:022f4290	Geese
+13:022f4296	Moon
+13:022f429c	Yoke
+13:022f42a2	Snake
+13:022f42a8	Arrow
+13:022f42ae	Circle
+13:022f42ba	Seki
+13:022f42c6	Ships
+13:022f42cc	MGun
+13:022f42d2	Guns
+13:022f42d8	Cav.
+13:022f42de	Bows
+13:022f42f0	Back
+13:022f42f8	OK
+13:022f4300	Select
+13:022f4314	None
+13:022f4374	Crane
+13:022f4380	Moon
+13:022f438c	Snake
+13:022f4398	Circle
+13:022f43a4	Arrow
+13:022f43bc	Geese
+13:022f43c8	Moon/Yoke
+13:022f43d4	Arrow/Snake
+13:022f43e0	Crane/Geese
+13:022f43ec	Yoke/Circle
+13:022f43f8	Scale
+13:022f70b0	Back
+# 14
+14:022d6ba0	Back
+14:022d6bb0	Select
+14:022ddaa0	Back
+14:022ddaa8	Select
+14:022ddab0	Back
+14:022ddab8	OK
+14:022ddac0	Select
+14:022ded64	OK
+14:022ded6c	Back
+14:022ded74	Select
+14:022ded7c	8 Kyushu Campaign
+14:022ded94	0 Nobunaga Comes of Age
+14:022dedac	4 Battle of Tedorigawa
+14:022dedc4	5 The Honnoji Incident
+14:022deddc	6 Battle of Shizugatake
+14:022dedf4	7 Komaki-Nagakute
+14:022dee0c	9 Odawara Campaign
+14:022dee24	2 Battle of Okehazama
+14:022dee3c	3 Encircling Nobunaga
+14:022dee54	1 Nobunaga Takes Over
+14:022dee70	10 War of Kings
+14:022def10	Back
+14:022def20	Apply
+14:022def28	OK
+14:022def30	Select
+14:022def40	From
+14:022def48	Castle
+14:022def50	To
+14:022def58	Ruler
+14:022def60	New Daimyo
+14:022def68	Place At
+14:022def90	Move Officers
+14:022defcc	Place Officers
+14:022defdc	Create Clan
+14:022df028	Change Ruling Clan
+14:022df050	Choose the officer\nwho will succeed.
+14:022df0b0	Choose the officer\nwho will rebel.
+14:022df0d4	Choose the successor's\ncastle.
+14:022df260	Choose the rebel's\ncastle.
+14:022df8f4	Here
+14:022df904	Provs
+14:022df908	Castle
+14:022df90c	Chosen
+14:022df924	Edit Branch Castle
+14:022df934	Change
+14:022df93c	%s under %s
+14:022df94c	%s independent
+14:022df95c	%s: no ruler
+14:022df9b8	Select
+14:022df9c8	Borders
+14:022df9f0	OK
+14:022df9f8	Back
+14:022dfa08	Normal
+14:022dfa28	Heroes
+14:022dfa30	Difficulty
+14:022dfa40	Text Speed
+14:022dfa4c	Own Battles
+14:022dfa58	Other Battles
+14:022dfa64	Reg. Items
+14:022dfa7c	Domains
+14:022dfa88	Reg. Officers
+14:022dfc50	%s
+14:022dfc84	Fictional Start
+14:022dfc94	Rebellion Start
+14:022dfcc4	Female
+14:022dfcdc	Male
+14:022dfcf0	Rough
+14:022dfcf8	Back
+14:022dfd00	Wary
+14:022dfd08	Neutral
+14:022dfd10	To Kyoto
+14:022dfd18	OK
+14:022dfd20	Talkative
+14:022dfd28	Hostile
+14:022dfd30	Open
+14:022dfd38	Dignified
+14:022dfd40	High
+14:022dfd48	Taciturn
+14:022dfd50	Low
+14:022dfd58	Noble
+14:022dfd60	Normal
+14:022dfd68	Select
+14:022dfd70	Cancel
+14:022dfd78	Utmost
+14:022dfd80	Ignores
+14:022dfd88	Unborn
+14:022dfd90	Lifespan
+14:022dfd98	Polite
+14:022dfda0	Cocky
+14:022dfdb0	Child
+14:022dfde8	Very Cons.
+14:022dfdf4	Conservative
+14:022dfe00	Progressive
+14:022dfe0c	Very Prog.
+14:022dfe18	Unify Region
+14:022e0878	
+14:022e087c	ABC
+14:022e0884	Hira.
+14:022e088c	Kata.
+14:022e08a0	Name
+14:022e08b0	Sex
+14:022e08b8	Parent
+14:022e08c0	Born
+14:022e08c8	Lifespan
+14:022e08d0	Stats
+14:022e08d8	Unit Aptitude
+14:022e08f0	Formation
+14:022e0918	POL
+14:022e0920	WAR
+14:022e0928	CMD
+14:022e0930	INT
+14:022e0938	Inf.
+14:022e0940	Cav.
+14:022e0948	Guns
+14:022e0950	Navy
+14:022e0958	Farm
+14:022e0960	Comm.
+14:022e0968	Build
+14:022e0970	Recruit
+14:022e0978	Diplo.
+14:022e0980	Volley
+14:022e0988	Fire Pot
+14:022e0990	Charge
+14:022e0998	M. Guns
+14:022e09a0	Ninja
+14:022e09a8	Tea
+14:022e09b0	Sword
+14:022e09b8	Monk
+14:022e09c0	Crane
+14:022e09c8	Scale
+14:022e09d0	Geese
+14:022e09d8	Moon
+14:022e09e8	Snake
+14:022e09f0	Arrow
+14:022e09f8	Circle
+14:022e0a00	Compat.
+14:022e0a08	Duty
+14:022e0a10	Max Duty
+14:022e0a1c	Speech
+14:022e0a30	Prest.
+14:022e0a38	Christianity
+14:022e0a44	Kyoto Drive
+14:022e0a5c	Type
+14:022e0a64	Grade
+14:022e0a6c	Stats
+14:022e0a7c	Unit
+14:022e0a84	Tea Ware
+14:022e0a90	Blade
+14:022e0a98	Ranged
+14:022e0aa4	Matchlock
+14:022e0aac	Pistol
+14:022e0ab4	Arms
+14:022e0abc	Horse
+14:022e0ac4	Hawk
+14:022e0ac8	Sword Book
+14:022e0ad0	Gunnery Book
+14:022e0ad8	Strategy Book
+14:022e0ae0	Medical Book
+14:022e0ae8	Ninja Book
+14:022e0af0	Navy Book
+14:022e0af8	Learning Book
+14:022e0b00	Farming Book
+14:022e0b08	Commerce Book
+14:022e0b10	Building Book
+14:022e0b18	Imported Book
+14:022e0b20	Literature Book
+14:022e0b28	Buddhism Book
+14:022e0b30	War Chronicle
+14:022e0b3c	Map
+14:022e0b44	Painting
+14:022e0b4c	Abacus
+14:022e0b54	Shogi Board
+14:022e0b5c	Go Board
+14:022e0b64	Compass
+14:022e0b6c	Nanban Clock
+14:022e0b78	Cross
+14:022e0b80	Telescope
+14:022e0b88	Tobacco
+14:022e0b90	Instrument
+14:022e0b98	Karuta
+14:022e0d7c	Grade %d
+14:022e0d8c	Get %s
+14:022e0e60	Fam
+14:022e0e64	Giv
+14:022e10d8	-
+14:022e10f4	-
+14:022e1ec8	The Tonsure
+14:022e1ed0	Death in Protest
+14:022e1ed8	Back
+14:022e1ee8	OK
+14:022e1ef0	Select
+14:022e1ef8	Divided Labour
+14:022e1f00	Build Free Market
+14:022e1f0c	Hold Tea Ceremony
+14:022e1f18	Three Cups of Tea
+14:022e1f24	Burning of Mt. Hiei
+14:022e1f30	Sword Lessons
+14:022e1f3c	Kiyosu Alliance
+14:022e1f48	Yoshinobu's Treason
+14:022e1f54	Fathers, Sons, Brothers
+14:022e1f60	Lesson of the Three Arrows
+14:022e1f6c	-
+14:022e1f78	The Honnoji Incident
+14:022e1f84	Kannonji Disturbance
+14:022e1f90	Sandals Kept Warm
+14:022e1f9c	Renaming Gifu
+14:022e1fa8	The Furious Incense
+14:022e1fb4	Missionary Visit
+14:022e1fc0	The Ranjatai Gift
+14:022e1fcc	A Mediocre Lord Steps Down
+14:022e1fd8	Sunset of a Great House
+14:022e1ff0	Farewell, Viper
+14:022e2010	Parting at Hitotoribashi
+14:022e2020	Pact at Zentokuji
+14:022e2030	Shogunate Post
+14:022e2040	Gunsmith Visit
+14:022e2050	Battle of Okehazama
+14:022e2070	From Kinoshita to Hashiba
+14:022e2080	Nagamasa Weds Ichi
+14:022e2090	Hold Tournament
+14:022e20a0	Meeting at Shotokuji
+14:022e20b0	From Hashiba to Toyotomi
+14:022e20d0	Kanto Kanrei
+14:022e20e0	The New Zhuge Liang
+14:022e20f0	Nikai Kuzure Incident
+14:022e2110	Birth of the Dragon of Echigo
+14:022e2120	End of the Tenbun War
+14:022e2130	A Young Lord's Troubles
+14:022e2150	Mogami Father and Son
+14:022e2160	The Ten Sanada Braves
+14:022e2170	Ieyasu's Agonising Choice
+14:022e21a8	Heroes Know Heroes
+14:022e21bc	A True Kuroda Warrior
+14:022e21d0	Burning of Mt. Hiei: Prologue
+14:022e21e4	The Eccentric's Prank: Go
+14:022e2200	The Eccentric's Prank: Cold Bath
+14:022e2344	23.Crimson Lantern
+14:022e2350	9.Clear Stream Path
+14:022e235c	7.Feast in Deep Snow
+14:022e2368	4.Spring Haze
+14:022e238c	17.Heartfelt Hope
+14:022e2398	12.Gathered Thoughts
+14:022e23a4	1.Budding Feelings
+14:022e23b4	2.Quiet Hermitage
+14:022e23c4	3.Breath of Schemes
+14:022e23d4	8.Blurred Memories
+14:022e23e4	21.Bound to Fate
+14:022e23f4	24.Schemer by Moonlight
+14:022e2414	10.Land of Mountain Mist
+14:022e2424	14.On the Brink of Madness
+14:022e2434	19.Beyond the Brink of Death
+14:022e2444	16.Endless Vow
+14:022e2454	18.Seeking the Burning Light
+14:022e2474	5.Unshaken Clouds
+14:022e2488	20.To a Dazzling Tomorrow
+14:022e249c	22.A Moment's Warmth
+14:022e24c4	13.Though I Never Go Home
+14:022e24d8	6.Path of Fleeting Dreams
+14:022e2888	BGM Mode
+14:022e28e8	Ofcr.
+14:022e28f0	Prov.
+14:022e28f8	Switch
+14:022e2900	Troops
+14:022e2908	Prest.
+14:022e2910	Cancel
+14:022e2918	Castles
+14:022e2920	OK
+14:022e29b0	Play as this clan?
+14:022e3014	Back to scenario selection.
+14:022e302c	No more daimyo can be chosen.
+14:022e31bc	Other
+14:022e31c4	Personnel
+14:022e31d0	Development
+14:022e31dc	Unify Region
+14:022e31e8	Defeat a Clan
+14:022e3358	Encircle Chosokabe
+14:022e3384	%3d
+14:022e3390	Kyushu
+14:022e3398	Kanto
+14:022e33a0	Tokai
+14:022e33a8	Tohoku
+14:022e33b0	Kinai
+14:022e33b8	Chugoku
+14:022e33c0	Shikoku
+14:022e33c8	Koshinetsu
+14:022e35fc	Rule every main castle,\nor else\nbecome Shogun, own %d+ main castles\nand ally with every daimyo.
+14:022e3668	Goal Achieved
+14:022e3674	Form a corps led by %s\nwith %d+ troops in all and\nmove it onto a tile next to\n%s.
+14:022e36bc	Fill every tile ruled by %s's\ncastles with development terrain.\nPaddies, towns, villages to LV3.\nNo flood control needed on rivers.
+14:022e3728	Stockpile %d+ rice in total.\n(Current total: %d)
+14:022e3758	Muster %d+ troops in total.\n(Current total: %d)
+14:022e3788	Station an officer with Gun aptitude A+\nand one with Navy aptitude A+ at\none of your castles with a port,\nand have 5000 gold ready.
+14:022e37e8	Raise Prestige to %d+.\n(Current Prestige: %d)
+14:022e3814	Control every main castle of %s.\n
+14:022e3840	 and %d more
+14:022e3848	Control every castle of %s.\n
+14:022e3864	Summon 4 Swordsman retainers to\nthe daimyo's seat and keep them there.\n(%d more needed)
+14:022e38b8	Summon 7 retainers who own grade 4+\ntea utensils to the daimyo's seat\nand keep them stationed there.\n(%d more needed)
+14:022e391c	Have %d retainers with\nIntellect of 75+.\n(%d more needed)\n
+14:022e3960	Have %d retainers with\nPolitics of 75+.\n(%d more needed)\n
+14:022e39a4	Have %d retainers with War or\nCommand of 75+, or War and\nCommand totalling 140+.\n(%d more needed)\n
+14:022e3a1c	Show your might: Prestige %d+.\n
+14:022e3a3c	Gain a court title of %s or higher.\n
+14:022e3a5c	Gain the title of Regent.\n
+14:022e3a74	(Current title: %s)\n
+14:022e3a88	(Current title: none)\n
+14:022e3aa0	Control every main castle of Shogun %s.\n
+14:022e3ac4	Control every main castle of Shogun %s.\n
+14:022e3ae8	Take %s in Yamashiro.\n
+14:022e3afc	Control every main castle in Kinai.\n
+14:022e3b1c	 must be yours.\n
+14:022e3b2c	Unify Japan
+14:022e3b38	Unify %s
+14:022e3b40	Other Clans
+14:022e3b4c	Defeat %s
+14:022e3b54	Take %s
+14:022e3b5c	Kyoto: Meet Shogun
+14:022e3b70	Kyoto: Aid Shogun
+14:022e3b84	Kyoto: Oust Shogun
+14:022e3b98	Encircle %s
+14:022e3ba8	Break Encirclement
+14:022e3bb8	Court Title
+14:022e3bc4	Gain War Talent
+14:022e3bd4	Gain Political Talent
+14:022e3be4	Gain Intellect Talent
+14:022e3bf4	Hold Tea Ceremony
+14:022e3c00	Hold Tournament
+14:022e3c10	Strengthen %s
+14:022e3c1c	Secure Rice
+14:022e3c28	Secure Troops
+14:022e3c34	Build Ironclads
+14:022e3c40	Raise Prestige
+14:022e3c4c	Unify %s Province
+14:022e3c58	Honganji Rises
+# 15
+15:022e8e48	Honpukuji 
+15:022e8e50	Shorenji 
+15:022e8e58	Gansenji 
+15:022e8e60	Joguji 
+15:022e8e68	Zuisenji 
+15:022e8e70	Ganshoji 
+15:022e8e78	Honganji 
+15:022e8e80	Saginomori Gobo 
+15:022e8e8c	Yoshizaki Gobo 
+15:022e9264	Guns
+15:022e926c	Smithy
+15:022e9274	-
+15:022e9278	Missionary
+15:022e9294	Ikko
+15:022e9398	Winter
+15:022e939c	Spring
+15:022e93a0	Autumn
+15:022e93a4	Summer
+15:022e9408	-
+15:022e94fc	OK
+15:022e9504	Cancel
+15:022e950c	Period 
+15:022e9514	Change Goal
+15:022e9564	Encircle Chosokabe
+15:022e97d4	Other
+15:022e97dc	Personnel
+15:022e97e8	Development
+15:022e97f4	Unify Region
+15:022e9800	Defeat a Clan
+15:022e99c8	Encircle Chosokabe
+15:022e99f4	%3d
+15:022e9a00	Kyushu
+15:022e9a08	Kanto
+15:022e9a10	Tokai
+15:022e9a18	Tohoku
+15:022e9a20	Kinai
+15:022e9a28	Chugoku
+15:022e9a30	Shikoku
+15:022e9a38	Koshinetsu
+15:022e9cb8	Rule every main castle,\nor else\nbecome Shogun, own %d+ main castles\nand ally with every daimyo.
+15:022e9d24	Goal Failed
+15:022e9d34	Goal Achieved
+15:022e9d40	Form a corps led by %s\nwith %d+ troops in all and\nmove it onto a tile next to\n%s.
+15:022e9d88	Fill every tile ruled by %s's\ncastles with development terrain.\nPaddies, towns, villages to LV3.\nNo flood control needed on rivers.
+15:022e9df4	Stockpile %d+ rice in total.\n(Current total: %d)
+15:022e9e24	Muster %d+ troops in total.\n(Current total: %d)
+15:022e9e54	Station an officer with Gun aptitude A+\nand one with Navy aptitude A+ at\none of your castles with a port,\nand have 5000 gold ready.
+15:022e9eb4	Raise Prestige to %d+.\n(Current Prestige: %d)
+15:022e9ee0	Control every main castle of %s.\n
+15:022e9f0c	 and %d more
+15:022e9f14	Control every castle of %s.\n
+15:022e9f30	Summon 4 Swordsman retainers to\nthe daimyo's seat and keep them there.\n(%d more needed)
+15:022e9f84	Summon 7 retainers who own grade 4+\ntea utensils to the daimyo's seat\nand keep them stationed there.\n(%d more needed)
+15:022e9fe8	Have %d retainers with\nIntellect of 75+.\n(%d more needed)\n
+15:022ea02c	Have %d retainers with\nPolitics of 75+.\n(%d more needed)\n
+15:022ea070	Have %d retainers with War or\nCommand of 75+, or War and\nCommand totalling 140+.\n(%d more needed)\n
+15:022ea0e8	Show your might: Prestige %d+.\n
+15:022ea108	Gain a court title of %s or higher.\n
+15:022ea128	Gain the title of Regent.\n
+15:022ea140	(Current title: %s)\n
+15:022ea154	(Current title: none)\n
+15:022ea16c	Control every main castle of Shogun %s.\n
+15:022ea190	Control every main castle of Shogun %s.\n
+15:022ea1b4	Take %s in Yamashiro.\n
+15:022ea1c8	Control every main castle in Kinai.\n
+15:022ea1e8	 must be yours.\n
+15:022ea1f8	Unify Japan
+15:022ea204	Unify %s
+15:022ea20c	Other Clans
+15:022ea218	Defeat %s
+15:022ea220	Take %s
+15:022ea228	Kyoto: Meet Shogun
+15:022ea23c	Kyoto: Aid Shogun
+15:022ea250	Kyoto: Oust Shogun
+15:022ea264	Encircle %s
+15:022ea274	Break Encirclement
+15:022ea284	Court Title
+15:022ea290	Gain War Talent
+15:022ea2a0	Gain Political Talent
+15:022ea2b0	Gain Intellect Talent
+15:022ea2c0	Hold Tea Ceremony
+15:022ea2cc	Hold Tournament
+15:022ea2dc	Strengthen %s
+15:022ea2e8	Secure Rice
+15:022ea2f4	Secure Troops
+15:022ea300	Build Ironclads
+15:022ea30c	Raise Prestige
+15:022ea318	Unify %s Province
+15:022ea324	Honganji Rises
+15:022ea368	Select
+15:022ea370	Clear
+15:022ea378	OK
+15:022ea380	Back
+15:022ea47c	Town
+15:022ea480	Goods
+15:022ea488	Village
+15:022ea48c	Smithy
+15:022ea494	Market
+15:022ea49c	Cancel
+15:022ea4a4	Period 
+15:022ea4ac	%d mo.
+15:022ea4b4	Gold
+15:022ea4dc	Lead
+15:022ea658	Gold Income
+15:022ea664	Rice Income
+15:022ea698	Speciality List
+15:022ea7a0	On %s orders
+15:022ea7b0	Period 
+15:022ea7b8	Move
+15:022ea7c0	Ofcr.
+15:022eaa6c	On %s orders
+15:022eaa84	Map
+15:022eabdc	No more domestic units can be formed.
+15:022eac00	Choose a castle to command.
+15:022eac20	Failed to get the commanding daimyo.
+15:022eac48	Not your own castle.
+15:022eac64	Cautious
+15:022eac70	Support
+15:022eac7c	Aggressive
+15:022eac88	None
+15:022eac94	Domestic
+15:022eaef0	No castle set.
+15:022eafa4	Horses
+15:022eafac	Guns
+15:022eb1a8	Not your castle.
+15:022eb26c	Outlaw
+15:022eb718	Not your castle.
+15:022eb998	You rule only one castle,\nso you cannot move.
+15:022eb9c0	You rule only one castle,\nso you cannot summon.
+15:022eb9e8	No officers can be dispatched.
+15:022eba04	No officers can be summoned.
+15:022edd90	Next Officer
+15:022eddac	%4d
+15:022eddbc	Is this all right?\n      Execute   Cancel
+15:022eddec	Calling
+15:022eddf4	Formation
+15:022eddfc	Domestic Skills
+15:022ede08	Battle Skills
+15:022ede14	Stats
+15:022ede1c	Unit Aptitude
+15:022ede28	%4d
+15:022ede34	Quit the officer editor.\nAre you sure?
+15:022ede60	Wary
+15:022ede68	Low
+15:022ede70	Talkative
+15:022ede78	Normal
+15:022ede80	To Kyoto
+15:022ede88	Rough
+15:022ede90	Noble
+15:022ede98	Dignified
+15:022edea0	Taciturn
+15:022edea8	Utmost
+15:022edeb0	Hostile
+15:022edeb8	High
+15:022edec0	Ignores
+15:022edec8	Open
+15:022eded0	Neutral
+15:022eded8	Polite
+15:022edee0	Cocky
+15:022edf04	Conservative
+15:022edf10	Progressive
+15:022edf1c	Very Prog.
+15:022edf28	Unify Region
+15:022edf90	Calling
+15:022edf98	Stats
+15:022edfa0	Unit
+15:022edfa8	Effect
+15:022ee814	Next Officer
+15:022ee83c	Get %s
+15:022ee848	Lv%2d
+15:022ee85c	Other
+15:022ee864	Go to Page
+15:022ee86c	Page
+15:022ee874	Choose Type
+15:022ee880	Reppuuden Princess
+15:022ee8b4	Sangokushi Historical
+15:022ee8c4	Sangokushi New (F)
+15:022ee8d4	Reppuuden New (F)
+15:022ee8e4	Sangokushi New (M)
+15:022ee8f4	Reppuuden Historical
+15:022ee904	Reppuuden New (M)
+15:022ee914	Genghis Khan (F)
+15:022ee928	Genghis Khan (M)
+15:022eeb04	
+15:022eeb08	Lifespan
+15:022ef3b8	No registered data.
+15:022ef3d0	Registered data is not loaded.\nLoad the registered data saved\non the MEMORY CARD?
+15:022ef430	The data has changed.\nSave the registered data?
+15:022ef468	Next Officer
+15:022ef54c	Family
+15:022ef550	Given
+15:022ef564	ABC
+15:022ef56c	Name
+15:022ef574	Hira.
+15:022ef57c	OK
+15:022ef584	Delete
+15:022ef58c	Cancel
+15:022ef594	Kata.
+15:022ef59c	Page
+15:022ef5a4	Enter Name
+15:022efefc	%s %s\nIs that right?
+15:022eff14	%s\nIs that right?
+15:022eff38	Other
+15:022eff68	Reppuuden New (M)
+15:022eff78	Reppuuden Historical
+15:022eff88	Sangokushi New (M)
+15:022eff98	Sangokushi Historical
+15:022effa8	Reppuuden New (F)
+15:022effb8	Reppuuden Princess
+15:022effc8	Sangokushi New (F)
+15:022effd8	Genghis Khan (F)
+15:022effec	Genghis Khan (M)
+15:022f043c	Treasure Type
+15:022f044c	Kyushu
+15:022f0454	Kanto
+15:022f045c	Tokai
+15:022f0464	Tohoku
+15:022f046c	Kinai
+15:022f0474	Chugoku
+15:022f047c	Shikoku
+15:022f0484	Koshinetsu

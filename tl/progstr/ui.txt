@@ -1,0 +1,503 @@
+# interface: main code, overlays 00-03, 07, 13, 15. The same Japanese elsewhere takes this English.
+A9:020e9780	Expert
+A9:020e9788	Novice
+A9:020ea5d0	Could not read the data.\n
+A9:020ea5ec	Turn the power off, take out\n
+A9:020ea608	and reinsert the DS card.
+A9:020ea620	Saving the game\nDo not turn off the power.
+A9:020ea64c	Could not read the data.\nTurn the power off and\nreinsert the DS card.
+A9:020ea698	Could not write the data.\nTurn the power off and\nreinsert the DS card.
+A9:020ea6e4	Could not initialise the data.\nTurn the power off and\nreinsert the DS card.
+A9:021325f0	Cas. ID
+A9:02133388	-
+A9:02134a00	Month %2d: rice
+A9:021350e0	-
+A9:021350ec	-
+A9:021350f0	-
+A9:021350f8	-
+A9:02135108	-
+A9:0213510c	-
+A9:02135110	-
+A9:0213514c	-
+A9:0213517c	-
+A9:02135214	-
+A9:0213522c	-
+A9:0213525c	-
+A9:0213526c	-
+A9:02135294	-
+A9:02135390	-
+A9:02136f94	: planning
+A9:021391f8	Choose the castle to send aid from
+A9:02139418	Choose the new C-in-C
+A9:02139434	Choose a successor
+A9:0214b5fc	Wait
+A9:0214b604	Menu
+A9:0214b614	Map ON
+A9:0214b61c	Map OFF
+A9:0214c9d0	%d, Month %d
+A9:0214c9dc	, your orders?
+A9:0214cc9c	Short
+A9:0214ce5c	Page
+A9:0214d6c4	Prev
+A9:0214d6cc	Next
+A9:0214d6dc	Which unit?
+A9:0214d6f8	Title Info
+A9:0214d704	Post Info
+A9:0214d714	Choose the officer for this task
+A9:0214d734	Choose the clan to send tribute to
+A9:0214d758	Choose the clan to demand surrender from
+A9:0214d780	Choose the clan to break the pact with
+A9:0214d7a8	Choose the clan to ask for aid
+A9:0214d7d0	Choose the clan for a marriage pact
+A9:0214d7f8	Choose the clan for an alliance
+A9:0214d830	Propose an alliance.
+A9:0214d844	Propose a marriage.
+A9:0214d85c	Try to absorb them.
+A9:0214d870	Demand surrender.
+A9:0214d884	Ask for aid.
+A9:0214d898	Send tribute.
+A9:0214d8b4	Break the pact.
+A9:0214d8c8	Are you sure?
+A9:0214d8dc	Choose the princess to marry off
+A9:0214d8fc	Choose the tribute
+A9:0214d914	Choose the independent power to absorb
+A9:0214d940	Choose the officers to summon
+A9:0214d960	To %s
+A9:0214d968	Summon them. Are you sure?
+A9:0214d99c	Move %s to %s
+A9:0214d9b8	%s to %s
+A9:0214d9c4	Dispatch them. Are you sure?
+A9:0214e078	...I am all alone... (sob)
+A9:0214e0a0	Gain
+A9:0214e0e4	%s mo.
+A9:0214e0ec	%syr
+A9:0214e10c	OK
+A9:0214e1b4	Change From
+A9:0214e1c0	Change To
+A9:0214e3d0	All Troops
+A9:0214e3dc	Choose the clan to name Enemy of Court
+A9:0214e400	Choose the clan to slander at Court
+A9:0214e58c	Choose the castle of the target officer.
+A9:0214e5b4	Choose the castle to plot against.
+A9:0214e5d4	Choose the castle to give orders to
+A9:0214e63c	Choose the destination.
+A9:0214e658	Choose the starting castle.
+A9:0214e6d4	Next
+A9:0214e6ec	Prev
+A9:0214e754	Castle
+A9:0214e75c	List of allied daimyo
+A9:0214e77c	Choose an officer to view
+A9:0214e7a0	Choose a castle to view
+A9:0214e7c4	Choose a unit to view
+A9:0214e7ec	Choose a treasure to view
+A9:0214e810	Princess
+A9:0214e9f8	  %02d
+A9:0214f86c	Choose the officer to delegate to
+A9:0214f890	Choose the officers to sortie
+A9:0214f8b4	Place your units
+A9:0214f9b8	\eC6%s\eC0:\nis this right?
+A9:0214f9d4	Until \eC0%4d/%2d
+A9:0214f9e8	Play Mode
+A9:0214f9f8	Short Play
+A9:0214fa28	S0 Coming of Age
+A9:0214fa34	S8 Kyushu
+A9:0214fa4c	Gallery
+A9:0214fa64	Glossary
+A9:0214fa70	Done
+A9:0214fa7c	Erase Data
+A9:0214fa88	S7 Komaki-Nagakute
+A9:0214fa98	S6 Shizugatake
+A9:0214faa8	S2 Okehazama
+A9:0214fab8	S3 Encirclement
+A9:0214fac8	S4 Tedorigawa
+A9:0214fad8	S9 Odawara
+A9:0214fae8	S5 Honnoji
+A9:0214faf8	S10 War of Kings
+A9:0214fb08	S1 Nobunaga Inherits
+A9:0214fb68	Resume the suspended game.\nAre you sure?
+A9:0214fb94	Loading erases the suspended\ngame. Are you sure?
+A9:0214fbcc	Suspend the game.\nAre you sure?
+A9:0214fbf0	Could not save the data.\nTurn the power off and\nreinsert the DS card.
+A9:0214fc40	The game has been saved.\nTouch to turn the power off.
+A9:0214fc70	Quit and return to the title screen.\nAre you sure?
+A9:0214fca4	Changed to normal play (unify Japan)
+A9:0214fcc4	%d players are in the game.\nEnd the game for everyone?
+A9:0214fcf0	Let the CPU play\n%s?
+A9:0214fd10	The CPU now plays\n%s.
+A9:0214fd30	Quit the game?
+A9:0214fd48	Let the CPU go on\nplaying from here?
+A9:0214fd74	Load this file?
+A9:0214fd88	The save data was damaged\nand has been initialised.
+A9:0214fdc0	Save the game?
+A9:0214fdd4	Overwrite this file?
+A9:0214fe28	%4d, Month %2d
+A9:0214fe3c	Normal Play (%dP)  %s
+A9:0214fe54	Short Play (%dP)  %s
+A9:0214fe70	New Daimyo (%dP)  %s
+A9:0214fe8c	Registered:
+A9:0214fe98	On
+A9:0214fea0	Off
+A9:0214fea8	Heroes:
+A9:0214feb0	Treasures:
+A9:0214febc	Choose a file to save to
+A9:0214fee4	Choose a file to load
+A9:0214ff1c	This erases all save data, with your new\nofficers, new treasures and any\nsuspended game. Are you sure?
+A9:0214ff80	After erasing the data, turn the power\noff once. Are you sure?
+A9:0214ffc4	The save data has been erased.\nTouch to turn the power off.
+A9:021501bc	Daimyo Info
+A9:02150404	Attack with bows
+A9:02150414	Choose a target
+A9:02150424	Build a branch castle
+A9:02150438	Organise a corps
+A9:0215044c	Delegate the battle
+A9:02150460	Change formation
+A9:02150474	Inspire the troops
+A9:02150488	Develop the castle's land
+A9:0215049c	My lord, your orders?
+A9:021504b0	Retreat from the battlefield
+A9:021504c4	Show castle information
+A9:021504d8	Stand by
+A9:021504ec	Show province information
+A9:02150500	Taunt an enemy unit
+A9:02150514	Make a unit retreat
+A9:02150528	Suspend the game
+A9:0215053c	Show the map of Japan
+A9:02150554	Diplomacy with other clans
+A9:0215056c	Show post information
+A9:02150584	Use a ploy on the enemy
+A9:0215059c	Raise the castle's defence
+A9:021505b4	Damage a gate
+A9:021505cc	Delegate the rule of castles
+A9:021505e4	Build a new road
+A9:021505fc	Set fire to an adjacent tile
+A9:02150614	Show officer information
+A9:0215062c	Show alliance information
+A9:02150644	Show daimyo information
+A9:0215065c	Show court title information
+A9:02150674	Choose the target of the action
+A9:0215068c	Throw an enemy unit into confusion
+A9:021506a4	Show speciality information
+A9:021506bc	Set fire to another clan's castle
+A9:021506d4	Attack the chosen target
+A9:021506ec	Show the goal of the game
+A9:02150704	Assassinate another clan's officer
+A9:0215071c	Plot against other clans
+A9:02150734	Demand another clan's surrender
+A9:0215074c	Make an enemy officer change sides
+A9:02150764	Show the officer's information
+A9:0215077c	Attack an enemy unit
+A9:02150794	Lower the enemy corps's morale
+A9:021507ac	Change the arms of infantry
+A9:021507c4	Change arms to infantry
+A9:021507dc	Show corps units
+A9:021507f8	Show building units
+A9:02150814	Attack all enemy units around
+A9:02150830	Show development units
+A9:0215084c	Buy goods from the merchant
+A9:02150868	Sell goods to the merchant
+A9:02150884	Marry a princess to a retainer
+A9:021508a0	Sway another clan's officer
+A9:021508bc	Fire guns at an enemy unit
+A9:021508d8	Show other information
+A9:021508f4	Fire cannon at an enemy unit
+A9:02150910	Form a building unit
+A9:0215092c	Split a corps unit
+A9:02150948	Join the chosen formation
+A9:02150964	Make enemy units fight each other
+A9:02150980	Transport supplies to a castle
+A9:0215099c	Urge the defenders to surrender
+A9:021509b8	Change the infantry's arms to bows
+A9:021509d4	Turn the unit
+A9:021509f0	Decide the prisoner's fate
+A9:02150a0c	Back to the previous command
+A9:02150a28	Charge an enemy unit repeatedly
+A9:02150a44	Quit and return to the title
+A9:02150a60	Build levees to control floods
+A9:02150a80	Show the chosen castle's information
+A9:02150aa0	Show the chosen officer's information
+A9:02150ac0	Wait here without acting
+A9:02150ae0	Ask the Court for a court title
+A9:02150b00	Change the infantry's arms to pikes
+A9:02150b20	Banish a retainer from the clan
+A9:02150b40	Move officers from this castle
+A9:02150b60	Urge another clan's officer to rebel
+A9:02150b80	Pursue the chosen corps unit
+A9:02150ba0	Show the province of the chosen castle
+A9:02150bc0	Recruit ronin as retainers
+A9:02150be0	Send orders by courier
+A9:02150c00	Show the daimyo of the chosen castle
+A9:02150c24	Move a building unit to a target
+A9:02150c48	Show the officers in the chosen castle
+A9:02150c6c	Win over a rival officer in secret
+A9:02150c90	Negotiate a non-aggression pact
+A9:02150cb4	Show information on princesses
+A9:02150cd8	Call officers from your other castles
+A9:02150cfc	Divide another daimyo from his vassals
+A9:02150d20	Offer a princess in marriage to a clan
+A9:02150d44	Give a treasure to raise friendship
+A9:02150d68	Give gold to win the Court's friendship
+A9:02150d8c	Send an envoy to slander a clan at Court
+A9:02150db0	Send out one reserve unit of the corps
+A9:02150dd4	Retire and leave the clan to a kinsman
+A9:02150df8	Change the settings of the game
+A9:02150e1c	Build a fence for better defence
+A9:02150e40	Show information on officers
+A9:02150e64	Show information on treasures
+A9:02150e88	Delegate recruiting, trade or castles
+A9:02150eb0	Rewards, betrothal, retirement and so on
+A9:02150ed8	Turn developed or built land back
+A9:02150f00	Urge an independent power to join you
+A9:02150f28	Ask an ally for aid in a siege battle
+A9:02150f50	Save the current game
+A9:02150f78	Load a saved game
+A9:02150fa0	Attack with all units in the formation
+A9:02150fc8	Attack with every unit that can attack
+A9:02150ff0	Build a mound: raises the tile by 1
+A9:02151018	Send an envoy to the Imperial Court
+A9:02151040	Set policy of units out of command range
+A9:02151068	Reorganise with another corps unit
+A9:02151090	Rally a confused or taunted unit
+A9:021510b8	Break off an alliance
+A9:021510e0	Ask the Court to name a clan its enemy
+A9:02151108	Reward vassals, or confiscate treasures
+A9:02151130	Choose a unit and jump to it
+A9:02151158	Quit and return to the title screen
+A9:02151180	Damage an adjacent fence, mound or gate
+A9:021511a8	Show various information on the castle
+A9:021511d0	Reduce the enemy leaders' couriers
+A9:021511fc	Ask the Court to pardon a Court enemy
+A9:02151228	Build or destroy fences, climb walls
+A9:02151254	Arms, policy and officer information
+A9:02151280	Show information on the units on the map
+A9:021512ac	Climb an adjacent wall into the castle
+A9:021512d8	Corps, development, building, moving
+A9:02151304	Show the officers of the unit
+A9:02151594	On
+A9:021515ac	Show
+A9:021515bc	Direct
+A9:021515cc	Short
+A9:021515d4	Off
+A9:021515dc	Hide
+A9:021515e4	Done
+00:0224a3a8	Strategist
+00:0224a3b4	Deputy
+00:0224a3c0	Quartermaster
+00:0224a3cc	C-in-C Form.
+00:0224a3d8	Dep. Form.
+00:0224a430	\eC3Units out \eC0%d/%d
+00:0224a448	Choose an officer to change the unit.
+00:0224a46c	Divide the rice
+00:0224a484	Corps A
+00:0224a490	Corps B
+00:0224a4b0	\eC3Corps A \eC0%s  \eC3Off. \eC0%-3d  \eC3Move \eC0%s
+00:0224a4e0	\eC3Troops \eC0%-5d  \eC3Can. \eC0%-2d  \eC3Ship \eC0%-2d  \eC3Rice \eC0%-5d
+00:0224a524	\eC3Gold \eC0%-5d\eC3Trp \eC0%-5d\eC3Hrs \eC0%-5d\eC3Gun \eC0%-5d
+00:0224a55c	\eC4Corps B \eC0%s  \eC4Off. \eC0%-3d  \eC4Move \eC0%s
+00:0224a58c	\eC4Troops \eC0%-5d  \eC4Can. \eC0%-2d  \eC4Ship \eC0%-2d  \eC4Rice \eC0%-5d
+00:0224a5d0	\eC4Gold \eC0%-5d\eC4Trp \eC0%-5d\eC4Hrs \eC0%-5d\eC4Gun \eC0%-5d
+00:0224a608	Form the \eC4%s\eC0 corps.\nAre you sure?
+00:0224a634	Give supplies to the new corps
+00:0224a658	Divide the supplies
+00:0224a674	\eC3Old: Gold \eC0%-5d\eC3Trp \eC0%-5d\eC3Hrs \eC0%-5d\eC3Gun \eC0%-5d
+00:0224a6b0	\eC4New: Gold \eC0%-5d\eC4Trp \eC0%-5d\eC4Hrs \eC0%-5d\eC4Gun \eC0%-5d
+00:0224a6ec	\eC3A: Gold \eC0%-5d\eC3Trp \eC0%-5d\eC3Hrs \eC0%-5d\eC3Gun \eC0%-5d
+00:0224a728	\eC4B: Gold \eC0%-5d\eC4Trp \eC0%-5d\eC4Hrs \eC0%-5d\eC4Gun \eC0%-5d
+00:0224a784	Give rice to the new corps
+00:0224a7a4	\eC3Old \eC0%-5d(%-4dmonths) \eC3Trp \eC0%-5d\eC3Off \eC0%-3d
+00:0224a7dc	\eC4New \eC0%-5d(%-4dmonths) \eC4Trp \eC0%-5d\eC4Off \eC0%-3d
+00:0224a814	\eC3A \eC0%-5d(%-4dmonths) \eC3Trp \eC0%-5d\eC3Off \eC0%-3d
+00:0224a84c	\eC4B \eC0%-5d(%-4dmonths) \eC4Trp \eC0%-5d\eC4Off \eC0%-3d
+00:0224a884	Enter the supplies
+00:0224a8a0	Gold     \eC0/\eC3         Trps     \eC0/
+00:0224a8cc	Hors     \eC0/\eC3         Guns     \eC0/
+00:0224a8fc	Enter the rice.
+00:0224a918	Trps      Off.    \eC01 mo.       rice
+00:0224a940	Rice     \eC0(     months)/\eC3
+00:0224a980	Owned
+00:0224a988	Arms
+00:0224a990	Equip
+00:0224a99c	Do not equip
+00:0224a9a8	Confirm the unit changes
+00:0224a9c0	 Unit      Troops        Can.    Ship
+00:0224a9f0	Change the unit of %s
+00:0224aa08	Trps               Move      Off.
+00:0224aa2c	Horses     Guns       Cannon   Ships
+00:0224ad10	Choose the staff officers
+00:0224ad30	Choose the C-in-C.
+00:0224b2fc	Choose officers to transfer to Corps B
+00:0224b328	Choose officers to transfer to Corps A
+00:0224b354	Choose the new corps's C-in-C
+00:0224b378	A corps can have at most 25 officers
+01:02246e10	 is acting
+02:02260a1c	Choose the officers to banish
+02:02260a3c	Banish %d officers.\nAre you sure?
+02:02260a64	Choose the officer to make your kinsman
+02:02260aa8	Marry \eC3%s\eC0 to \eC4%s\eC0.\nAre you sure?
+02:02260adc	Choose a successor
+02:02260b80	Reward or confiscate?
+02:02260b98	\eC4Give\eC0%4d
+02:02260ba8	\eC4Take\eC0%4d
+02:02260bb8	Carry this out.\nAre you sure?
+02:02260bdc	Choose the officer to reward
+02:02260c00	Recruit them.\nAre you sure?
+02:02260c28	independent powers.
+02:02260c38	Castle
+02:02260c7c	
+02:02260c8c	own castles.
+02:02260c9c	builds up its forces.
+02:02260cb4	Weakens the chosen castle with plots.
+02:02260cd4	You can choose castles of daimyo who
+02:02260cf4	Sends aid when an enemy corps comes
+02:02260d14	are not your allies.
+02:02260d34	near the chosen castle. Otherwise
+02:02260d54	Develops the castle as a source of
+02:02260d74	supplies and transports them to the
+02:02260d94	Tries to capture the chosen castle.
+02:02260db4	You can choose castles of daimyo who
+02:02260dd4	chosen castle. You can choose your
+02:02260df4	are not your allies, and castles of
+02:02260e14	You can choose your own castles.
+02:02260e34	      No delegation            
+02:02260e54	Delegate this castle.\nAre you sure?
+02:02260ea4	Orders now
+02:02260eb8	Choose the orders for %s
+02:02260f70	Trader
+02:02260f7c	Choose what to sell
+02:02260f9c	Choose what to buy
+02:02260fbc	\eC4Rate \eC0%3d.%1d  %3d.%1d  %3d.%1d
+02:02260fe4	\eC4Deal \eC0%5d  %5d  %5d
+02:02261028	\eC4Gold
+02:02261030	\eC4Own   \eC0%4d
+02:02261044	\eC4Sell  \eC0%4d
+02:02261058	\eC4Gold \eC0%5d
+02:02261068	Proceeds \eC0%6d
+02:02261078	\eC4Cost
+02:02261080	\eC4Stock \eC0%4d
+02:02261094	\eC4Buy   \eC0%4d
+02:022610a8	\eC4Sum  \eC0%5d
+02:022610b8	Total \eC0%6d  \eC6Left 
+02:022610dc	\eC4Off.
+02:022610ec	Choose the castle to plot against
+02:0226110c	Choose the officer to incite
+02:0226114c	Choose the officer to assassinate
+02:0226116c	Choose the target of the rumours
+02:02261190	Choose the officer to sway
+02:022611b4	Choose the officer to urge to rebel
+02:022611d8	Choose the castle of the target officer
+02:0226120c	Incite the officer.
+02:02261220	Urge a rebellion.
+02:02261234	Spread rumours.
+02:02261248	Sway the officer.
+02:0226125c	Assassinate them.
+02:02261270	Carry out the plot.
+02:022612a0	Enter the gold to give
+02:02261338	Ask for a title.
+02:02261354	Name them enemy.
+02:02261368	Ask for a pardon.
+02:02261384	Give the gold.
+02:02261398	Slander them.
+03:0226101c	Choose the quartermaster.
+03:02261038	Choose the strategist
+03:02261050	Choose %d officers to sortie
+03:02261288	The battle resumes
+03:022618b8	-
+03:022618c8	-
+03:022618e0	-
+06:0226b880	Indeed.
+06:0226b9c0	Haa...
+06:0226c874	Yes
+07:02285c58	Go on with which daimyo?
+13:022f27b0	-
+13:022f40ec	Hill
+13:022f40f4	Twr
+13:022f40fc	Grass
+13:022f4104	Shoal
+13:022f410c	Keep
+13:022f4114	Bare
+13:022f411c	Bailey
+13:022f4144	Sand
+13:022f4224	Gt
+13:022f4230	Bld
+13:022f4308	Long Snake
+13:022f4320	Circle
+13:022f432c	Yoke
+13:022f4338	Crane Wing
+13:022f4344	Crescent
+13:022f4350	Fish Scale
+13:022f435c	Arrowhead
+13:022f4368	Geese
+13:022f4404	Choose the formation of %s
+13:022f70d8	Turn Map
+13:022f70e4	Officers
+13:022f70f0	Choose a unit
+13:022f979c	, place your units
+15:022e929c	Choose the target castle.
+15:022e937c	Recruit\n\eC4%s\eC0?
+15:022e94e8	%4d, Month %2d\n    %s
+15:022e954c	-
+15:022e972c	\eC4Deadline: \eC0%4d/%2d
+15:022e9748	\eC4Period: \eC0%3d years
+15:022e9760	\eC4Daimyo: \eC0%s
+15:022e9774	Goal: \eC6%s
+15:022ea330	Choose the magistrate
+15:022ea348	Choose the officers to take part
+15:022ea388	Entrust
+15:022ea394	Clear Plan
+15:022ea3a0	Switch
+15:022ea3ac	Carry out the development plan
+15:022ea3c4	Plan the development
+15:022ea3dc	Choose the officers for development
+15:022ea3fc	Return the working officers to the castle
+15:022ea42c	 Cost:%d
+15:022ea450	Officers
+15:022ea45c	Plan
+15:022ea468	All Return
+15:022ea474	Fields
+15:022ea4c0	/%d left
+15:022ea4c8	Fm  Com
+15:022ea4d4	Bld\x1f\x2cOff
+15:022ea4e8	Entrust the development?
+15:022ea504	Your magistrate has no domestic\nskill: no Lv3 development.
+15:022ea670	\eC4Crop \eC0Mo.%d
+15:022ea68c	Yield
+15:022eafb4	Choose a treasure
+15:022eafcc	Choose the officer to trade with the merchant
+15:022eb984	Ends in 
+15:022eb994	
+15:022ebb64	Choose the officer for this task.
+13:022f42c0	Atake
+A9:021349f4	Month %2d: gold
+A9:021357d0	Longer life
+A9:02139184	No treasures.
+A9:02139400	Choose a new magistrate
+A9:0213a8a8	 Castle
+A9:0213a8ad	 Hall
+A9:0213a8b2	 Gobo
+A9:0213a8b7	 Palace
+A9:0213a8bc	ji
+A9:0213a8c1	 Fort
+A9:0213a8c6	
+A9:0213b558	End the turn?
+00:0224a38c	Set up your units
+00:0224b2d8	Choose officers for the new corps
+02:02260748	%s
+02:02260b50	Grant an officer a court title
+02:02260f34	%s: how much to %s?
+03:02260ffc	Choose up to %d deputies.
+05:02290dd0	The castle is besieged.
+05:02290dfc	In confusion.
+05:022916e8	No daimyo set.
+05:0229187c	No retainers.
+05:02291d54	No more branch castles can be built here.
+05:0229227c	No ronin.
+06:02267fe8	Imagawa's Ambition: How to Play
+06:0226802c	In this tutorial, Imagawa Yoshimoto\nteaches his son Ujizane\nhow to play the game.
+10:02272348	All clans are gone.
+13:022f3b68	Mo. %2d, %2d
+13:022f4200	Surrender the castle?
+14:022df6e8	Choose the starting castle
+15:022ea648	\eC4Name \eC0%s
+15:022eabc0	No officer can do this.
+15:022eb370	This month's work\nis already done.
+15:022ebb44	Choose the ronin to recruit
+15:022ef854	-

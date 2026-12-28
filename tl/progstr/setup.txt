@@ -1,0 +1,406 @@
+# overlay 14: new-game setup
+14:022d6bb8	Prev
+14:022d6bc0	Next
+14:022d6bc8	Tap an item to see it explained on the top screen.
+14:022deccc	Choose the number of players.
+14:022decec	You cannot act in watch mode.\nTurn off the power to quit.
+14:022ded30	Are you sure?
+14:022dee90	Choose the clan to display.
+14:022deeb0	Choose the clan you will play.
+14:022deed4	Choose a clan: player %s
+14:022df708	Choose the castle to move to.
+14:022df728	Choose the officer to move.
+14:022df748	Choose the new daimyo's home base.
+14:022df76c	Choose the officer to make daimyo.
+14:022df790	Choose the castle whose ruling daimyo to change.
+14:022df7b8	Choose the daimyo who will rule.
+14:022df7d8	Choose a castle for the registered officer.
+14:022df800	Choose the registered officer to place.
+14:022df824	Choose the castle to change.
+14:022df844	Choose the daimyo to show on the top screen.
+14:022df86c	Choose the item to change.
+14:022df88c	Set up a new daimyo.
+14:022df8a4	Set the ruling daimyo.
+14:022df8bc	Place registered officers.
+14:022df8d4	Free or unify branch castles.
+14:022def70	Base
+14:022df918	%2d/%2d
+14:022df96c	  /  
+14:022df974	Joining
+14:022df980	Retainers
+14:022dfc2c	Play Mode
+14:022dfc3c	Players
+14:022dfc48	%s
+14:022dfc58	Normal Play
+14:022dfc64	Short Play
+14:022dfc74	New Daimyo Play
+14:022dfca4	Base
+14:022dfcac	Adoption Start
+14:022e0700	Choose the treasure to edit.
+14:022e0720	Choose the treasure to delete.
+14:022e0740	176-225
+14:022e0750	6 BC-AD 57
+14:022e075c	????-168 BC
+14:022e076c	100-44 BC
+14:022e0780	\x1f\x29-
+14:022e0788	????\x1f\x2d-
+14:022e0794	
+14:022e0798	????
+14:022e07a0	Choose the officer to be the parent.
+14:022e07c0	Choose the officer to own it.
+14:022e07e4	Select one to see its details on the top screen.
+14:022e080c	Choose the officer to edit.
+14:022e082c	Choose the officer to delete.
+14:022e0894	Done
+14:022e08a8	Face
+14:022e08e4	Skills/Calling
+14:022e08f8	Compat./Duty
+14:022e0904	Trait
+14:022e090c	Done
+14:022e09e0	Yoke
+14:022e0a24	Thinking
+14:022e0a50	Picture
+14:022e0a74	Owner
+14:022e0ba0	Enter family and given names (8 letters each).
+14:022e0bc8	Choose the item to edit.
+14:022e0be8	Set the sex.
+14:022e0c00	Enter the year of birth.
+14:022e0c1c	Enter the lifespan.
+14:022e0c34	Set the unit aptitudes.
+14:022e0c50	Set the skills and calling.
+14:022e0c70	Set the formations.
+14:022e0c88	Set the personality.
+14:022e0ca4	Enter the treasure's name (max. 12 letters).
+14:022e0cd0	Enter the grade.
+14:022e0ce8	Enter how much the stats rise.
+14:022e0d08	Enter how much the unit types rise.
+14:022e0d28	Compat.: 
+14:022e0d30	Duty: 
+14:022e0d38	Max Duty: 
+14:022e0d44	Speech: 
+14:022e0d4c	Thinking: 
+14:022e0d58	Prest.: 
+14:022e0d60	Christianity: 
+14:022e0d6c	Kyoto Drive: 
+14:022e0d94	New Ofcr.
+14:022e0d9c	You can create original officers.
+14:022e0dc0	You can register up to 40 new officers.
+14:022e0de4	New Item
+14:022e0dec	You can create original treasures.
+14:022e0e10	You can register up to 30 new treasures.
+14:022e0e34	You can also choose who
+14:022e0e50	owns a new treasure.
+14:022e0e68	 will be changed.
+14:022e0e78	 will be created.
+14:022e0e88	Are you sure?
+14:022e0e9c	The chosen officer will be deleted.
+14:022e0eb8	The chosen treasure will be deleted.
+14:022e2308	Prev
+14:022e2310	Next
+14:022e2318	Historic Events
+14:022e2328	/55 got
+14:022e2330	Complete
+14:022e3378	%4d/%2d
+14:022d6ba8	Page
+14:022df1f4	Choose the new officer to make your retainer.
+14:022df288	Choose the officers who will join the rebellion.
+14:022def84	Daimyo Info
+14:022def18	Next
+14:022def38	Prev
+14:022df090	0 Nobunaga Comes of Age (1546/3)
+14:022df23c	1 Nobunaga Inherits (1551/3)
+14:022df1ac	2 Battle of Okehazama (1560/5)
+14:022df1d0	3 Ring Around Nobunaga (1570/9)
+14:022df0f8	4 Battle of Tedorigawa (1577/9)
+14:022df11c	5 The Honnoji Incident (1582/3)
+14:022df140	6 Battle of Shizugatake (1583/4)
+14:022df164	7 Komaki-Nagakute (1584/3)
+14:022df070	8 Kyushu Campaign (1586/1)
+14:022df188	9 Odawara Campaign (1589/11)
+14:022df218	10 War of the Kings (1570/9)
+14:022dfa00	Show
+14:022dfa38	Hide
+14:022dfa10	Appear
+14:022dfa18	Absent
+14:022df9d8	Novice
+14:022df9e0	Expert
+14:022df9e8	Watch
+14:022df9b0	Direct
+14:022dfa20	Skip
+14:022df9c0	Short
+14:022df9d0	Long
+14:022dfaa4	Scenario 0  1546/3  Nobunaga Comes of Age
+14:022dfbe0	Scenario 1  1551/3  Nobunaga Inherits
+14:022dfae4	Scenario 2  1560/5  Battle of Okehazama
+14:022dfb08	Scenario 3  1570/9  Ring Around Nobunaga
+14:022dfb2c	Scenario 4  1577/9  Battle of Tedorigawa
+14:022dfb50	Scenario 5  1582/3  The Honnoji Incident
+14:022dfb74	Scenario 6  1583/4  Battle of Shizugatake
+14:022dfb98	Scenario 7  1584/3  Komaki-Nagakute
+14:022dfac4	Scenario 8  1586/1  Kyushu Campaign
+14:022dfbbc	Scenario 9  1589/11  Odawara Campaign
+14:022dfc04	Scenario 10  1570/9  War of the Kings
+14:022dfa94	Restore Defaults
+14:022dfa70	Done
+14:022dfdb8	Delete 1
+14:022dfda8	Clear
+14:022dfdd0	Next Name
+14:022dfddc	Change Type
+14:022e03d0	Choose the item to change.
+14:022e01e8	Enter the compatibility.
+14:022e0200	Enter the duty.
+14:022e02f4	Enter the maximum duty.
+14:022e0330	Choose the ability to change.
+14:022e0350	Enter the Politics value.
+14:022e0370	Enter the War value.
+14:022e0390	Enter the Command value.
+14:022e03b0	Enter the Intellect value.
+14:022e0290	Face: \eC6Nobunaga New (M)
+14:022e02a8	Face: \eC6Nobunaga New (F)
+14:022e02c0	Face: \eC6Nobunaga Historical
+14:022dfe60	Face: \eC6Nobunaga Lady
+14:022e00f8	Face: \eC6Sangokushi Officer
+14:022dff50	Face: \eC6Sangokushi Woman
+14:022e0110	Face: \eC6Genghis Khan (M)
+14:022e0128	Face: \eC6Genghis Khan (F)
+14:022dfe4c	Face: \eC6Other
+14:022e0140	Type: \eC6Tea Ware
+14:022dfe74	Type: \eC6Blade
+14:022e0158	Type: \eC6Ranged
+14:022dff64	Type: \eC6Matchlock
+14:022dfe88	Type: \eC6Pistol
+14:022dff78	Type: \eC6Arms
+14:022dfe9c	Type: \eC6Horse
+14:022dfe3c	Type: \eC6Hawk
+14:022dff8c	Type: \eC6Sword Book
+14:022dffa0	Type: \eC6Gunnery Book
+14:022dffb4	Type: \eC6Strategy Book
+14:022dfeb0	Type: \eC6Medical Book
+14:022dffc8	Type: \eC6Ninja Book
+14:022dffdc	Type: \eC6Navy Book
+14:022dfff0	Type: \eC6Learning Book
+14:022e0004	Type: \eC6Farming Book
+14:022e0018	Type: \eC6Commerce Book
+14:022e002c	Type: \eC6Building Book
+14:022e0040	Type: \eC6Imported Book
+14:022e0054	Type: \eC6Literature Book
+14:022e0068	Type: \eC6Buddhism Book
+14:022e0170	Type: \eC6War Chronicle
+14:022dfec4	Type: \eC6Map
+14:022dfed8	Type: \eC6Painting
+14:022dfeec	Type: \eC6Abacus
+14:022e007c	Type: \eC6Shogi Board
+14:022dff00	Type: \eC6Go Board
+14:022e0090	Type: \eC6Compass
+14:022e0188	Type: \eC6Nanban Clock
+14:022e00a4	Type: \eC6Cross
+14:022e00b8	Type: \eC6Telescope
+14:022dff14	Type: \eC6Tobacco
+14:022dff28	Type: \eC6Instrument
+14:022e00cc	Type: \eC6Karuta
+14:022e05f8	\eC4Tea Ware\eC0: grants Tea; raises Max Duty
+14:022e03f0	\eC4Blade\eC0: War up, Infantry up
+14:022e0554	\eC4Ranged\eC0: grants Ninja; War up
+14:022e0410	\eC4Matchlock\eC0: grants Volley; Guns up
+14:022e0310	\eC4Pistol\eC0: grants M. Guns; Guns up
+14:022e01a0	\eC4Arms\eC0: Command up
+14:022e0628	\eC4Horse\eC0: grants Charge; Cavalry up; sure retreat
+14:022dff3c	\eC4Hawk\eC0: grants Recruit
+14:022e01b8	\eC4Sword Book\eC0: grants Sword
+14:022e0434	\eC4Gunnery Book\eC0: grants Volley; Guns up
+14:022e0658	\eC4Strategy Book\eC0: Intellect up; all formations usable
+14:022e02d8	\eC4Medical Book\eC0: longer life
+14:022e0458	\eC4Ninja Book\eC0: grants Ninja; Intellect up
+14:022e01d0	\eC4Navy Book\eC0: Navy up
+14:022e0218	\eC4Learning Book\eC0: Politics up
+14:022e047c	\eC4Farming Book\eC0: grants Farm; Politics up
+14:022e04a0	\eC4Commerce Book\eC0: grants Comm.; Politics up
+14:022e04c4	\eC4Building Book\eC0: grants Build; Politics up
+14:022e0578	\eC4Imported Book\eC0: favours Christianity
+14:022e0230	\eC4Literature Book\eC0: grants Diplo.
+14:022e04e8	\eC4Buddhism Book\eC0: grants Monk; Politics up
+14:022e050c	\eC4War Chronicle\eC0: grants Fire Pot; Intellect up
+14:022e0530	\eC4Map\eC0: raises corps movement
+14:022dfdc0	\eC4Painting
+14:022e00e0	\eC4Abacus\eC0: grants Comm.
+14:022e0688	\eC4Shogi Board\eC0: Intellect up; all formations usable
+14:022e05c8	\eC4Go Board\eC0: Intellect up; all formations usable
+14:022e0248	\eC4Compass\eC0: Navy up
+14:022dfe30	\eC4Nanban Clock
+14:022e05a0	\eC4Cross\eC0: favours Christianity
+14:022e0260	\eC4Telescope\eC0: grants Recruit
+14:022e0278	\eC4Tobacco\eC0: shorter life
+14:022dfdc8	\eC4Instrument
+14:022dfe24	\eC4Karuta
+14:022e1ee0	Page
+14:022d6f40	Victory and Defeat 1
+14:022d6f18	Victory and Defeat 2
+14:022d6c08	Prestige 1
+14:022d6c10	Prestige 2
+14:022d70e4	Rank and Troop Numbers 1
+14:022d7084	Rank and Troop Numbers 2
+14:022d6cd0	Officer Traits 1
+14:022d6d00	Officer Traits 2
+14:022d6c70	Officer Traits 3
+14:022d6ca0	Castle Domains
+14:022d6c38	Dev. Terrain 1
+14:022d6c44	Dev. Terrain 2
+14:022d6c2c	Planning
+14:022d6c00	Units 1
+14:022d6bf8	Units 2
+14:022d6c18	Units 3
+14:022d6c20	Corps Size
+14:022d6cc0	Small Field Battle 1
+14:022d6ce0	Small Field Battle 2
+14:022d6d10	Medium Field Battle 1
+14:022d6c80	Medium Field Battle 2
+14:022d6cb0	Medium Field Battle 3
+14:022d6c90	Large Field Battle 1
+14:022d6c60	Large Field Battle 2
+14:022d6cf0	Large Field Battle 3
+14:022d6d90	Medium Siege Battle 1
+14:022d6dc0	Medium Siege Battle 2
+14:022d6d30	Medium Siege Battle 3
+14:022d6d60	Large Siege Battle 1
+14:022d6db0	Large Siege Battle 2
+14:022d6d50	Large Siege Battle 3
+14:022d6bf0	Naval
+14:022d6d70	How Battles End
+14:022d6e8c	Officer Rankings 1
+14:022d6ea0	Officer Rankings 2
+14:022d6edc	Officer Rankings 3
+14:022d6ef0	Officer Rankings 4
+14:022d6eb4	Officer Rankings 5
+14:022d6ec8	Officer Rankings 6
+14:022d6e78	Officer Rankings 7
+14:022d6e00	Officer Rankings 8
+14:022d6d20	New Officers 1
+14:022d6d40	New Officers 2
+14:022d6d80	New Officers 3
+14:022d6da0	New Officers 4
+14:022d6c50	New Treasures
+14:022d7174	Short Play Mode 1
+14:022d718c	Short Play Mode 2
+14:022d71a4	Short Play Mode 3
+14:022d700c	New Daimyo Mode 1
+14:022d70cc	New Daimyo Mode 2
+14:022d709c	New Daimyo Mode 3
+14:022d70fc	New Daimyo Mode 4
+14:022d706c	New Daimyo Mode 5
+14:022d71bc	Secret: Custom Formations 1
+14:022d71d4	Secret: Custom Formations 2
+14:022d71ec	Secret: Custom Formations 3
+14:022d715c	Sortie! Siege Detachments 1
+14:022d7204	Sortie! Siege Detachments 2
+14:022d721c	Sortie! Siege Detachments 3
+14:022d6f54	Raiding Supply Trains 1
+14:022d6f2c	Raiding Supply Trains 2
+14:022d6f68	Raiding Supply Trains 3
+14:022d730c	Sell Off Those Horses and Guns! 1
+14:022d7328	Sell Off Those Horses and Guns! 2
+14:022d7344	Sell Off Those Horses and Guns! 3
+14:022d6df0	The Road Barrier 1
+14:022d6dd0	The Road Barrier 2
+14:022d6de0	The Road Barrier 3
+14:022d7144	A Network of Castle Roles 1
+14:022d7234	A Network of Castle Roles 2
+14:022d724c	A Network of Castle Roles 3
+14:022d7054	Towns with Merchants 1
+14:022d712c	Towns with Merchants 2
+14:022d6ff4	Towns with Merchants 3
+14:022d6fdc	Fill Gaps with Treasures! 1
+14:022d70b4	Fill Gaps with Treasures! 2
+14:022d6f94	Fill Gaps with Treasures! 3
+14:022d6e50	Building Under Fire 1
+14:022d6f04	Building Under Fire 2
+14:022d6e14	Building Under Fire 3
+14:022d6f7c	Surround and Starve Them 1
+14:022d6fac	Surround and Starve Them 2
+14:022d6fc4	Surround and Starve Them 3
+14:022d7360	Not Losing Is Winning: Go for a Draw 1
+14:022d7380	Not Losing Is Winning: Go for a Draw 2
+14:022d73a0	Not Losing Is Winning: Go for a Draw 3
+14:022d72f0	Exploiting the Gunners' Weak Point 1
+14:022d7264	Exploiting the Gunners' Weak Point 2
+14:022d7280	Exploiting the Gunners' Weak Point 3
+14:022d729c	Raise Prestige, Move First! 1
+14:022d72b8	Raise Prestige, Move First! 2
+14:022d72d4	Raise Prestige, Move First! 3
+14:022d7114	Treasures as Money Orders 1
+14:022d7024	Treasures as Money Orders 2
+14:022d703c	Treasures as Money Orders 3
+14:022d6e3c	Take Only Main Castles 1
+14:022d6e28	Take Only Main Castles 2
+14:022d6e64	Take Only Main Castles 3
+14:022ddbac	Since the Onin War, strife had only spread\nacross the land. Takeda Harunobu drove out
+14:022dea24	his father to lead his clan. Saito Dosan rose\nfrom oil seller to lord of Mino in one life.
+14:022dea74	Imagawa Yoshimoto held Suruga and Totomi,\nwith Mikawa's Matsudaira under him. As lords
+14:022ddedc	everywhere staked their claims, in Owari\nthe Oda heir, Nobunaga, came of age. A wind
+14:022ddb64	born amid the turmoil of war began to blow,\nfierce and keen, to put an end to the strife.
+14:022ddccc	Oda Nobuhide, who had been gaining ground\nin his drive to unite Owari, died of illness.
+14:022de934	His heir was Nobunaga, a youth of eighteen\nknown as a great fool. When he took over,
+14:022de484	Nobuhide's foes at home grew bold, and some\nretainers even plotted to set up his brother
+14:022dde44	Nobuyuki instead. To the east, too, Imagawa\nYoshimoto watched for a chance to invade.
+14:022de188	Amid this turmoil, Nobunaga rose to unite\nOwari, the task his father never finished.
+14:022ddd14	The wars raged on with no end in sight...\nThe shogunate, powerless to restore order,
+14:022ddd60	sank ever further. Meanwhile, some warlords\nwho had grown strong by subduing neighbours
+14:022de00c	now dared to march on Kyoto and rule the\nrealm. One was Imagawa Yoshimoto of Suruga,
+14:022de704	the finest archer on the Tokai road. He called\nup Suruga, Totomi and Mikawa, mustered
+14:022de26c	40,000 men and set out for the capital.\nIn his path lay Nobunaga's province of Owari.
+14:022ddf28	Nobunaga had made Ashikaga Yoshiaki Shogun,\nbut Yoshiaki, fearing the rise of the Oda,
+14:022de058	secretly schemed to ring him with foes: Azai\nand Asakura, beaten at Anegawa, the Ikko,
+14:022de5c4	Enryakuji on Mt. Hiei, and Takeda Shingen,\nTiger of Kai. Kennyo, head of the Ikko sect,
+14:022de614	pressed by Nobunaga to pay levies and quit\nIshiyama, ordered his followers everywhere
+14:022dddac	to bring Nobunaga down, and they attacked.\nKinai faced the fires of war once more.
+14:022de0f0	Uesugi Kenshin, Dragon of Echigo, moved at\nlast. His fated rival Takeda Shingen had died,
+14:022de664	and Shingen's heir Katsuyori, crushed by Oda\nand Tokugawa at Nagashino, had lost heart.
+14:022de6b4	At Shogun Yoshiaki's call, Kenshin joined the\nring around Nobunaga and pushed westward.
+14:022de13c	Nobunaga headed east to hem him in. The two\narmies faced off across the Tedori. The age's
+14:022de754	mightiest general and its conqueror were about\nto fight their first and last battle.
+14:022de7f4	The Oda domain had swollen at great speed,\nand rule of the realm was close at hand.
+14:022de304	Kinai was wholly Oda's. Shibata Katsuie in the\nnorth and Hashiba Hideyoshi in Chugoku fought
+14:022de894	on. In the 2nd month of 1582, seeing his armies\nahead on every front, Nobunaga judged it time
+14:022ddbf4	to destroy the Takeda. He sent out his main\nforce under his heir, Nobutada. What fate
+14:022ddc3c	lay in store for Nobunaga as he swept onward?\nHe had no way of knowing.
+14:022de8e4	With the realm almost in his grasp, Nobunaga\nlost his life. Akechi Mitsuhide's rebellion
+14:022de984	succeeded, but he was slain before he could\nseize power, and the wars flared up anew.
+14:022de350	Who would be the new wind to put them out?\nHashiba Hideyoshi, who slew Mitsuhide and
+14:022de39c	backed Nobutada's infant son Sanboshi, and\nShibata Katsuie, greatest of the Oda vassals,
+14:022ddb20	backing Nobunaga's third son Nobutaka: these\ntwo camps were about to fight for the realm.
+14:022dde90	Hideyoshi had destroyed Katsuie and was\nsecuring his place as Nobunaga's successor.
+14:022deac4	Wary of his rise, Nobunaga's second son Oda\nNobukatsu allied with Tokugawa Ieyasu, and
+14:022de434	joined Hideyoshi's foes across the land to\nthreaten his rear. Hideyoshi, to contain them,
+14:022de1d4	waged a war of diplomacy, and the strife\nspread nationwide. In the 3rd month of 1584,
+14:022ddfc0	Nobukatsu and Ieyasu resolved on war. The duel\nof two giants, Hideyoshi and Ieyasu, was near.
+14:022de4d4	Having slain Ryuzoji Takanobu, the Shimazu\nmoved north to conquer all Kyushu. They drove
+14:022de524	Otomo Sorin, master of northern Kyushu, back\ninto Bungo. Helpless before them, Sorin
+14:022de574	begged Toyotomi Hideyoshi for aid. He ordered\nthe Shimazu to make peace, but Shimazu
+14:022de0a4	Yoshihisa refused and pressed harder, to take\nKyushu before the Toyotomi army came.
+14:022ddadc	With peace talks failed, Hideyoshi marched,\nsending Chugoku and Shikoku lords ahead.
+14:022dddf8	The Court gave him the name Toyotomi, and at\nlast Hideyoshi became Regent. The Chosokabe,
+14:022de7a4	the Shimazu and the Tokugawa, his foe at\nKomaki-Nagakute, submitted one by one. Now
+14:022de844	master of the realm in name and fact, he\nbanned private wars between daimyo. In 1589,
+14:022de220	a Hojo retainer broke the ban and invaded\nKozuke. Hideyoshi resolved to destroy the
+14:022ddc84	defiant Hojo, ordered the lords to war and\nled a great host against Odawara.
+14:022de2b8	In the late 16th century, upon a war-torn\nJapan, there descended heroes of old:
+14:022de9d4	generals of the Three Kingdoms, fierce Mongol\nwarriors, and the samurai who founded the
+14:022de3e8	Kamakura shogunate. These shining heroes of\nhistory now rose as contenders for the realm,
+14:022ddf74	to make their names ring out once more. Who\nwill rule, the daimyo or the heroes of old?
+14:022ddac8	Never had war been so tense.
+14:022defbc	Successor
+14:022df000	New Retainer
+14:022def78	Done
+14:022defec	Rebel Officer
+14:022defac	Participants
+14:022df014	Unify / Free
+14:022def9c	Movers
+14:022df03c	Reg. Officers
+14:022e10e0	etc.
+14:022e2060	Nobunaga Weds Kicho
+14:022e2000	Ieyasu Weds Sena
+14:022e1fe4	Christians Come
+14:022e2140	Azuchi Built
+14:022e20c0	Building Azuchi
+14:022e2100	Nobuyasu Weds Gotoku
+14:022e2180	Nanban Wisdom: Clock
+14:022e2194	Nanban Wisdom: Globe

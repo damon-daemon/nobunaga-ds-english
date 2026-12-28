@@ -1,0 +1,45 @@
+# labels found in session 5 (progstr.MORE, INPLACE, last entries of the unit table)
+13:022f4228	Fn
+13:022f422c	Md
+13:022f42e4	Pike
+13:022f42ea	Inf.
+A9:021329cc	Veteran
+A9:02134bdc	Ships
+A9:0213588c	Farming
+A9:0213a114	Unknown
+A9:0213a714	Gold
+A9:0214e748	Specialities
+A9:02151584	Long
+A9:0215185c	Select
+00:0224ac40	Map
+00:0224ba44	Map
+02:0225fdbc	Select
+05:02290f3c	Incite
+05:02290fd4	Yamashina 
+08:0227b218	Ueno 
+09:0227c2b4	Ueno 
+09:0227c370	Ueno 
+09:0227c424	Yamashina 
+10:0227295c	Yamashina 
+13:022f09ac	Next Unit
+14:022dda98	OK
+15:022ea794	Wait
+15:022eaa64	Ikko
+15:022eaf9c	Rice
+15:022eb264	Title
+15:022edef8	Very Cons.
+15:022edf88	Skill
+15:022f04ac	Unify Japan
+13:022f2820	Gate
+A9:0214a2b4	Sort
+# session 8: labels directly behind a pointer (found with tools/missed.py)
+A9:0214e81c	Sort
+02:0225fbc4	Sort
+14:022e233c	11.Wild Souls
+14:022e2380	15.Glaring Riders
+14:022e3200	Shogun & Court
+15:022e9818	Shogun & Court
+A9:021370f8	Konjac
+05:02291068	Subdue
+15:022f0184	Choose the face type
+15:022e8e40	Honrenji

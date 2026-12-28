@@ -1,0 +1,399 @@
+# tutorial: overlay 06
+06:02268078	Choose the scene you want to see.
+06:02268098	~ Epilogue ~
+06:022680ac	My lord, something does not sit\nright with me. The Oda are far too\nweak. Could this not be a trick?
+06:0226810c	Surely not. Come, ride our momentum\nall the way to the capital, Kyoto!
+06:02268150	At once, my lord!
+06:0226815c	My lord, my unit will\nhead for Marune Fort.
+06:02268184	Ah, very well. I count on you.
+06:02268198	Yes, my lord! (...No doubt they will meet\na counterattack by Nobunaga's main\nOda force, and the Imagawa army will\ncollapse... Farewell, Lord Yoshimoto!)
+06:022681fc	Time to march on, I suppose.
+06:02268210	The 5th month of Eiroku 3 (1560)... Having\nbeaten the Oda at Okehazama, the Imagawa\narmy resumed its advance in high spirits.
+06:0226825c	What fate awaits the Imagawa\narmy ahead? No one knows...
+06:022682ac	Imagawa Ambition: End
+06:022682c0	I shall explain the prisoner window with an\nexample: deciding Hayashi Michikatsu's fate.
+06:02268304	...... I have no wish to\nspeak of anything now...
+06:02268324	When you capture an enemy officer in\nbattle, the prisoner is shown on the upper\nscreen, and you can decide his fate.
+06:02268374	I do not like this one's face. I\nmay as well take this chance to...
+06:022683a4	Fool! As our provinces grow, we shall run short\nof officers. Never hesitate to recruit able men.
+06:022683f8	...Very well... It cannot\nbe helped now...
+06:02268428	Hayashi Michikatsu has been\nrecruited by the Imagawa clan.
+06:02268448	Well, well, how good that Lord Hayashi\nhas come over to us... Now, on to\na grand feast! Everything is ready.
+06:022684b8	And I have prepared\nyour favourite, Father...
+06:022684e4	Oh? My favourite, you say? Come,\ndon't be so coy. Out with it.
+06:0226851c	A hawk, Father! I got Nobuoki\nto give your hawk back!
+06:0226855c	Why, how wonderful! That pleases\nme. Well, where is it, the hawk?
+06:02268590	It's right here! This grilled\nbird! Please, eat your fill.
+06:022685dc	Grilled!? Y-you... You mean\nyou grilled my beloved Shiro!?
+06:0226861c	Yes! You love hawk so\nmuch, Father, don't you?...
+06:0226864c	Y-you fool! Hawks are kept\nfor hawking, not for eating!
+06:02268688	H-how dare you do that to my\nShiro... I never want to see your face\nagain. Go home and stay confined!
+06:022686d4	... (And I wanted to play kickball\nto my heart's content in Kyoto...)
+06:02268710	Ah, what fun! Father! A great victory\nfor us! Let us feast at once...
+06:0226875c	Wait, wait. When you capture enemy\nofficers in battle, you must decide\nwhat to do with the prisoners.
+06:022687a0	Fate?
+06:022687a8	Yes. Whether to put them\nto death, persuade them to\nserve you, or set them free.
+06:022687f4	Ujizane,\nwatch closely.
+06:02268808	F-Father... Um, I have already\nmade ready the feast...
+06:02268844	Fool! The feast can wait!
+06:02268860	Er, yes.
+06:02268868	I shall explain how a battle\ngoes with an example:\na large field battle.
+06:02268898	First, deploying units.
+06:022688b0	Then let us put your unit right\nbeside the enemy commander,\nFather, and finish it at a stroke!
+06:02268900	At first you may deploy only\non the places shown in red.
+06:02268938	And units are deployed in a set order.
+06:02268958	The attacker, then the defender,\ngets a turn to deploy, in that order.
+06:02268988	When your turn comes, deploy in this order:\ncommander-in-chief, deputies, strategist,\nsupply unit, then the other units.
+06:022689e8	So first I shall deploy my unit,\nthat of the commander-in-chief.
+06:02268a18	A blue frame around your\nunit, Father! How very stylish!
+06:02268a5c	That is the formation marker. The formation\nchosen at the council of war is shown here.
+06:02268aa8	A unit placed inside the formation\nmarker joins that formation. Now\nlet us deploy the other units too.
+06:02268b08	That completes our preparations.\nNow, the battle begins!
+06:02268b3c	Select a unit, and it can move or attack.
+06:02268b70	The area around a\nunit that has turned blue is\nthat unit's movement range.
+06:02268bac	Choose a destination in the\nmovement range to move to that tile.
+06:02268be0	Oh!? How mysterious! The units inside\nthe formation marker moved together\nwith your commander-in-chief's unit!?
+06:02268c3c	Yes. When you move the\ncommander-in-chief's or a deputy's\nunit that forms a formation...
+06:02268c7c	the other units in that formation move with\nit. Now let us move the other units too.
+06:02268cd0	A sword above the enemy\nunits!? Is it ninja magic!?
+06:02268cfc	That is the attack marker. Select an enemy\nunit that has the marker to attack it.
+06:02268d50	Have a commander-in-chief or deputy in\nformation attack, and every unit in that\nformation attacks: a "formation attack".
+06:02268db4	A formation attack has tremendous power,\nthough it varies with the type of formation.
+06:02268dfc	Also, brute force alone does not always\nwin a battle. That is when you use ruses.
+06:02268e40	Use ruses well, and you can\nturn even a losing fight around.
+06:02268e6c	Now, let us try [Rattle]\non an enemy unit.
+06:02268e98	Your lord cares nothing for his soldiers'\nlives. Do not throw yours away for nothing!
+06:02268edc	Do not falter! Why are you\nwavering? Do something!
+06:02268f10	Hayashi Michikatsu's\nunit is confused.
+06:02268f2c	Oh! So this is a ruse!\nWell done, Father!
+06:02268f50	Yes, yes. Confuse the commander-in-chief's\nor a deputy's unit that forms a\nformation, and the formation breaks.
+06:02268fa4	Right! Crush them in one push!
+06:02268fc4	Ha ha ha, we will make\nyou the dirt of the\nfields! Men, follow me!
+06:02268ffc	Hayashi Michikatsu\nwas captured by\nOkabe Motonobu.
+06:02269020	Hayashi Michikatsu's corps\nhas lost its commander's unit.
+06:02269048	Now they too will have learned\nthe might of the Imagawa clan...
+06:02269084	The Imagawa army wins!
+06:02269098	Fight on like this: wipe out the enemy\ncommander-in-chief's unit, or bring the enemy\ncorps' morale to 0, and you win the battle.
+06:022690f8	The Oda run away, the cowards! Come at\nme in your tens of thousands, you'll never\nbeat the great Ujizane! Serves you right!
+06:02269154	... (Far too weak... Is it a trick to\nlure us deep into their land...?)
+06:02269194	The 5th month of Eiroku 3, Okehazama,\nOwari... 2 in the afternoon... The Imagawa\narmy has engaged the Oda army.
+06:022691e4	You are amazing, Father.\nAre you not afraid of war?
+06:02269210	Heh heh heh. Do you know what\nthe neighbouring lands call me?
+06:02269254	"The Finest Bowman of the Tokaido", I believe...
+06:02269274	Ha ha ha! Just so! I say it myself, but I am\nskilled at war... I scarcely recall ever losing.
+06:022692d8	Amazing! How do you do it?
+06:022692f8	I grasp the flow of battle. Know the flow\nand you can stay calm and unhurried...\nThat composure is the secret of victory.
+06:02269368	F-Father! Please, you must\nteach me this flow of battle!
+06:022693b0	Let me see. I shall\nteach you, with a review\nof what you know.
+06:022693dc	To fight a battle, first form a corps unit and\nset its attack target: a corps unit or a castle.
+06:0226942c	When the corps unit reaches its target, the\ncouncil of war screen appears and the council\nis held. When it ends, the Battle Screen appears.
+06:02269490	On the Battle Screen, you first\ndeploy your units. Once they\nare deployed, the battle begins.
+06:022694cc	In battle, attacker and defender take\nturns. When your turn comes, carry\nout battle commands unit by unit.
+06:02269538	This repeats until the attacker or the defender\nmeets a victory condition, and the battle ends.
+06:0226957c	Well? Now that you know the flow\nof battle, do you not feel stronger?
+06:022695b8	Indeed! Suddenly\nI am full of fight.
+06:022695e0	I, Ujizane, will scatter\nthe puny Owari corps!
+06:02269614	When the council of war ends and\nbattle begins, this screen appears.\nIt is called the Battle Screen.
+06:0226965c	First, look at the upper screen.
+06:02269678	In the centre is the whole map. Red\nis the attacker, blue the defender,\nand green the unit at the cursor.
+06:022696d0	The 2 marks at lower left are weather\nand wind. Note that some commands\ncannot be used in certain weather.
+06:0226972c	Next, the numbers.
+06:02269740	They show both armies' troops, morale,\nunits and rice. The attacker is on the\nleft, the defender on the right. Next,\nlook at both sides of the upper screen.
+06:022697ac	The army whose Attacking or Defending\nsign is lit is the one taking its turn.
+06:022697e4	The upper screen is handy: it also shows\ninformation on the unit or terrain you select.
+06:02269838	Now for the lower screen.
+06:02269854	Tell friend from foe by\nthe colour of a unit's flag.
+06:02269874	This is a formation marker. It appears\nwhen the commander-in-chief or a\ndeputy has a formation.
+06:022698b4	It appears only in medium\nand large field battles.
+06:022698e4	The line around the commander-in-chief is\nthe command range. In a large field battle, you\ncan give direct orders only to units inside it.
+06:0226994c	It does not appear in small or\nmedium field battles, nor in sieges.
+06:02269988	Select a unit, and it is ready to move\nor attack. Select it again in that state,\nand the battle commands appear.
+06:022699f4	The terrain that has changed colour\nis the unit's movement range. Select\nterrain within it, and the unit moves.
+06:02269a48	The mark shown above an\nenemy is the attack marker.
+06:02269a74	Select an enemy showing\nthe marker to attack it.
+06:02269ab0	If there is a choice of attacks, they\nare shown after you select the enemy.
+06:02269af4	To end your turn (wait), choose the\n[Wait] guide button. You will be asked\nto confirm: choose Yes to end the turn.
+06:02269b74	Note also that\nbattle commands...
+06:02269b90	(1) are given unit by unit; (2) each\nunit may carry out only one per turn;
+06:02269bc8	(3) differ with the size of the battle;\n(4) in a large field battle, only units inside the\ncommand range can act. Those are the 4 rules.
+06:02269c34	Well? Do you\nunderstand?
+06:02269c4c	I have mastered it completely.
+06:02269c60	Liar...
+06:02269c70	A fib... squeak!
+06:02269c80	Late in the 5th month of Eiroku 3\n(1560)... The great Imagawa army\nbound for Kyoto was suddenly attacked\nby the Oda near Okehazama in Owari.
+06:02269cd8	Ha ha ha! Nobunaga dares to\nsally out? Has he lost his mind!
+06:02269d10	Ah-ah-ah, F-Father! Surely we won't\nlose here at Okehazama and change\nthe course of history... will we?
+06:02269d78	Hmph, impossible!
+06:02269d8c	By the way,\nUjizane, how do\nyou feel just now?
+06:02269db0	T-terrible. My heart is pounding.
+06:02269de0	Ha ha ha, is that so! Good. Then your mind must\nbe sharp. I shall teach you the battle screen.
+06:02269e3c	N-now?
+06:02269e4c	I shall explain the council of\nwar window with an example:\nthe Imagawa council.
+06:02269e88	A council of war may be held before battle.\nFirst you choose the officers who go.
+06:02269ecc	This is the council of war window.\nNow let us hold the council.
+06:02269f04	Here you set the strategist, supply\nand deputy units, and the formations\nof commander and deputy.
+06:02269f4c	The strategist unit can use many ruses,\nso choose an officer with high Intellect.
+06:02269f8c	If the supply unit is beaten,\nmorale suffers, so choose\nan officer with high Command.
+06:02269fcc	For a deputy unit, pick an officer who\nhas formations and high War and Command.
+06:0226a000	Formations can be changed\nduring battle with [Form].
+06:0226a024	Oh... By the way,\nwhat is a formation?
+06:0226a054	The order in which troops are drawn up\nfor battle! Born in an age of war and\nyou do not know what a formation is!
+06:0226a09c	The type of formation changes\nattack, defence and movement.
+06:0226a0dc	Formations can be changed in\nbattle, but you must first set the\nopening one at the council of war.
+06:0226a128	That ends the council of war.\nNote that what the council covers\ndepends on the size of the battle.
+06:0226a170	F-Father, it will be all right, won't it?\nWe will win, won't we? (...This is bad.\nIt has turned into a real battle...)
+06:0226a1d4	Fear not!
+06:0226a1e0	Late in the 5th month of Eiroku\n3 (1560)... Imagawa Yoshimoto gathered his\narmy for Kyoto at Okazaki Castle in Mikawa.
+06:0226a228	My lord!! At last we march for Kyoto!
+06:0226a25c	Owari and its like we will\nscatter at a single blow...
+06:0226a27c	Father!! I, Ujizane, will do my best\ntoo! (...Heh heh, once in Kyoto I'll\nplay kickball to my heart's content...)
+06:0226a2d4	Men! We march!
+06:0226a2ec	A great corps of the Oda clan,\nled by Hayashi Michikatsu, has\nattacked the Imagawa clan's\ncorps of Imagawa Yoshimoto.
+06:0226a334	Aaah!! Father! Enemy troops!
+06:0226a358	Do not panic. That is the corps of the\nfool of Owari. We will crush it with ease.
+06:0226a39c	But first... Before a great battle like\nthis, we must hold a council of war\nand choose the officers who go, the\nstrategist, the deputies and so on.
+06:0226a404	I shall explain forming and dispatching\na corps unit with an example: the\nImagawa army entering Hanazawa.
+06:0226a448	To form a corps unit, choose\nthe command [Deploy] -> [Corps].
+06:0226a48c	First, the officers who join.
+06:0226a4a8	When choosing them, bear this\nin mind: the number of officers\ndecides the size of the corps.
+06:0226a510	Corps size?
+06:0226a520	Yes. In battle, an officer and troops\nmake 1 unit, and the number of\nunits changes the size of the corps.
+06:0226a584	5 units or fewer make a small\ncorps, 6 to 10 a medium corps,\nand 11 or more a large corps.
+06:0226a5d8	And what difference does\nthe size of the corps make?
+06:0226a610	Put simply, a large corps tends to bring on\na large battle, and a small one a small battle.
+06:0226a678	Ah... So the number of officers affects\nthe size of the corps, and the size of\nthe corps affects the size of the battle.
+06:0226a6c0	Just so.
+06:0226a6d4	Once the officers are set, you choose\na commander-in-chief from among them.
+06:0226a708	The higher the\ncommander-in-chief's War and\nCommand, the stronger the corps.
+06:0226a738	If his abilities are low, you\nmay pick a better-suited\none from among the officers.
+06:0226a774	But the daimyo is always commander-in-chief,\nso then you cannot choose one.
+06:0226a7b4	Once the officers are set, a list\nof them appears. To change a unit's\nsettings, choose the officer to change.
+06:0226a818	On this screen you can change unit\ntype, troops, cannon and ironclads.
+06:0226a84c	Unit type means the kind of unit. There are 4:\nInfantry, Cavalry, Gunners and Mounted Gunners.
+06:0226a8a0	A unit's way of attacking, attack\nand defence depend on its unit type.
+06:0226a8dc	Infantry is the basic type and costs nothing,\nyet it is versatile: in battle it can change\nits arms to bows or pikes, and use [Climb].
+06:0226a958	Cavalry moves far, and being able\nto [Charge] is a joy. Of course, it\nneeds as many horses as troops.
+06:0226a9c0	Gunners' great strength is attacking with\nguns. But they move and defend poorly,\nso they may suit sieges. Of course,\nthey cannot be formed without guns.
+06:0226aa44	Mounted Gunners take the best of Cavalry and\nGunners. But they need the Mounted Gunner\nskill, plus as many horses and guns as troops.
+06:0226aac0	Next, the troops. The most an\nofficer can lead is set by his rank.
+06:0226ab00	1000 for a daimyo, 900 for\na Senior Elder, 800 for an Elder,\n700 for a Commander, 600 for\na General and 500 for a Captain.
+06:0226ab5c	If you have cannon or ironclads,\nyou can give them to each officer.
+06:0226ab9c	Each officer has unit aptitudes and\nis good with different unit types. Some\nbattle skills work only with a certain type.
+06:0226ac14	Next, enter the rice. Monthly use depends\non the number of officers and troops.
+06:0226ac58	Last, enter the supplies to\ncarry, and the corps is complete.
+06:0226ac88	With that, the corps unit is complete.
+06:0226aca8	Once you come this far, you can\nno longer cancel forming the corps.
+06:0226acdc	Oh! The land around Sunpu Castle, is it not?
+06:0226ad00	Once the corps unit is formed,\nchoose the target it is to move to.
+06:0226ad40	While you choose the target, the\nStrategy Screen shows how far\nthe unit can move in one turn.
+06:0226ad90	You may choose a target out of range,\nof course; then the unit moves as far as\nit can each turn, heading for the target.
+06:0226ae04	After the target is set, commands\nappear. They differ with the target.
+06:0226ae48	Forward!
+06:0226ae54	!?... Wh-why are you in the corps unit!
+06:0226ae84	What's the harm, Father! I\nwill show you what I can do!
+06:0226aeb4	The 5th month of Eiroku 3 (1560)...\nImagawa Yoshimoto, resolved\nto march on Kyoto, issued a call to\narms to Suruga, Totomi and Mikawa.
+06:0226af08	Sunpu Castle...
+06:0226af1c	Asahina shall lead the infantry... Okazaki\nCastle... Motoyasu, the cavalry... and the rice...
+06:0226af60	Father!! I have a request. Let\nme join this march on Kyoto!
+06:0226afa8	Ah, Ujizane! I am just about to form\na corps unit and send it to Okazaki\nCastle. Forgive me, but could it wait?
+06:0226b00c	W-well, yes.
+06:0226b018	Oh, of course! Let me teach\nyou how to form a corps unit.
+06:0226b058	You form a corps unit to fight a\nbattle, or to carry supplies (rice, gold,\nhorses, troops, guns) to a castle.
+06:0226b0c0	A corps unit? How do I form one?
+06:0226b0ec	Well, the command for forming a\ncorps unit is [Deploy] - [Corps].
+06:0226b130	In [Corps] you decide the officers and\nthe number of troops in the corps,\nthen enter its destination and action.
+06:0226b180	There are 6 actions: [Attack],\n[Organise], [Split], [Supply],\n[Pursue] and [Move].
+06:0226b1c8	To attack another daimyo's castle\nor corps, choose [Attack]; to enter\na castle you rule, choose [Move].
+06:0226b23c	I mean to lead the army out of Sunpu,\nenter neighbouring Hanazawa Castle,\nthen march on to Okazaki Castle in\nMikawa and join Matsudaira Motoyasu.
+06:0226b2b0	Now I shall form and dispatch\na corps unit. Watch closely!
+06:0226b2ec	I shall explain foreign affairs commands with an\nexample: Ujizane's ploy against Kiyosu Castle.
+06:0226b334	For foreign affairs, choose\n[Intrigue], [Diplomacy] or [Court]\nfrom the strategy commands.
+06:0226b380	Choose a command, then the destination and the\nofficer to send. That is the basic procedure.
+06:0226b3c8	To carry out a ploy, choose\nthe command [Intrigue] -> [Ploy].
+06:0226b400	First, choose the castle to work against.
+06:0226b424	The higher the officer's Intellect,\nthe likelier success, and likelier\nstill if the officer's calling is ninja.
+06:0226b478	As for [Diplomacy] and [Court],\nthe higher the daimyo's Prestige\nand court friendship, the better...
+06:0226b4c0	and the higher the officer's Politics, the\nlikelier success; if the officer has the\nDiplomacy skill, the chance rises further.
+06:0226b51c	But this time I shall\ndeliberately choose Ujizane.
+06:0226b548	The period is the time needed\nbefore the plot is carried out.
+06:0226b578	Choose Yes here, and the ploy is carried out.
+06:0226b5a4	Ready, men? We now set fire to Kiyosu\nCastle. If we succeed, the Imagawa\nclan's future is assured. Let's go!
+06:0226b604	...The wind has changed... This is\nnothing but a bonfire... Let us\nwithdraw before they grow wary.
+06:0226b664	To arms, to arms!\nIntruders! Seize them!
+06:0226b68c	They are rather good...\nLet us retreat for now.
+06:0226b6c0	F-Father! I faileeed!
+06:0226b6e4	Hmph! So their guard was tighter\nthan expected! (Fool he may be,\nbut better than Ujizane, it seems...)
+06:0226b730	With Matsudaira Motoyasu now kin, Imagawa\nYoshimoto's preparations to march on\nKyoto had entered their final stage...
+06:0226b77c	One day...
+06:0226b790	My lord! Land development has borne\nfruit and our province is strong! And\nall your vassals are eager for battle!
+06:0226b7d0	Then now is surely the time to\nmarch on Kyoto, as you have wished!
+06:0226b800	No, wait. The time is not yet ripe.
+06:0226b820	Not yet...?
+06:0226b834	Just so. Before I move the army,\nthere is something I wish to do.
+06:0226b86c	Foreign affairs?
+06:0226b888	But we already have alliances with the Takeda\nand the Hojo... Surely there is no fear of them\nthreatening our rear while we are on campaign...
+06:0226b8f0	What more do you intend to do?
+06:0226b918	That is a secret. Fetch\nUjizane! You may withdraw.
+06:0226b950	At once, my lord! (...What\nis His Lordship up to?)
+06:0226b980	Ah, Ujizane, you are here!
+06:0226b994	Today I shall teach you about foreign affairs.
+06:0226b9c8	The commands for foreign affairs\nare [Intrigue], [Diplomacy] and [Court].
+06:0226ba00	[Intrigue] covers all kinds of plotting:\nluring other clans' officers to defect or rebel,\nsetting fire to other clans' castles, and so on.
+06:0226ba7c	[Intrigue] has 6 subcommands:\n[Incite], [Revolt], [Rumours],\n[Sway], [Murder] and [Ploy].
+06:0226bad8	[Diplomacy] is for all kinds of diplomatic\nactivity: making alliances with other clans,\nabsorbing independent powers, and so on.
+06:0226bb40	[Diplomacy] has 7 subcommands:\n[Alliance], [Marry], [Absorb], [Demand],\n[Tribute], [Break] and [Aid].
+06:0226bba4	[Court] works on the Imperial Court:\nurging it to grant court titles, or to issue\nan edict naming an enemy of the court.
+06:0226bc00	[Court] has 5 subcommands:\n[Court Title], [Enemy of Court],\n[Pardon], [Present] and [Slander].
+06:0226bc54	My, what a lot of commands there are.
+06:0226bc80	Ha ha ha! You need not remember\nthem all. A rough idea will do.
+06:0226bcc4	More to the point, there is\nsomething I want you to do.
+06:0226bcf0	What might that be?
+06:0226bd08	Yes. Go to Kiyosu Castle in Owari,\nset fire to it, and lower its defence.
+06:0226bd54	What!? M-me?
+06:0226bd70	Just so. By rights I should send\nsomeone with high Intellect...
+06:0226bda4	But Owari is ruled by that fool Nobunaga,\nso his guard must be lax. Besides, no\none in the Imagawa house runs away\nfaster than you. You will be fine.
+06:0226be1c	Well... I am not very confident, but...
+06:0226be40	I shall explain personnel commands with\nan example: betrothing Matsudaira\nMotoyasu and Princess Sena.
+06:0226be84	For personnel, choose one of [Deploy]\n- [Dispatch]/[Summon], [Castle] or\n[Daimyo] from the strategy commands.
+06:0226bedc	Choose the officer concerned, then\nthe destination, the princess or the\ngift. That is the basic procedure.
+06:0226bf28	To arrange a betrothal, choose\nthe command [Daimyo] -> [Betroth].
+06:0226bf60	First, choose which of your\nvassals is to be betrothed.
+06:0226bf8c	Next, choose the princess to marry.
+06:0226bfa8	Once you have chosen the officer and\nthe princess, the betrothal is made.
+06:0226bfd8	For your sake, I will become one of the\nfinest generals of the Imagawa clan.
+06:0226c004	I will serve you with all my heart, so that\nyou may fulfil the Imagawa clan's ambitions.
+06:0226c050	Motoyasu! From now on you\nare my nephew. Mark that well!
+06:0226c08c	Yes, my lord! (...So now I am kin of\nthe Imagawa... At this rate the Matsudaira will\nnever stand on their own... What am I to do?)
+06:0226c0f4	Ha ha ha, you make a fine pair!\nWhat a happy day this is, ha ha ha!
+06:0226c134	Some months later...
+06:0226c144	Father!! The land development is complete.\nNow we can expect a larger income, I believe...
+06:0226c19c	I see, well done... By the way, do\nyou know the saying "People are the\nstone walls, people are the castle"?
+06:0226c1f8	N-no.
+06:0226c204	"Win good men and use them well: the\nart of personnel is the secret of keeping\na domain." Wise words of Lord Takeda.
+06:0226c264	The art of personnel...?
+06:0226c278	Judge your officers' abilities, give\nthem a chance to shine, win their\nhearts... Personnel matters greatly.
+06:0226c2c8	The personnel commands are [Dispatch],\n[Summon], [Castle] and [Daimyo].
+06:0226c308	[Dispatch] and [Summon] send officers\nto other castles or call them in from other\ncastles. They are subcommands of [Deploy].
+06:0226c374	[Castle] is for recruiting ronin in the castle\ntown, trading with its merchants, delegating\nthe castle to an officer, and the like.
+06:0226c3e8	[Castle] has 4 subcommands:\n[Recruit], [Buy], [Sell] and [Delegate].
+06:0226c430	Note that [Recruit], [Buy] and [Sell]\ncan be used only when ronin or\nmerchants are in the castle town.
+06:0226c47c	Be eager to recruit ronin, all the more so\nearly in the game, when you lack officers.
+06:0226c4d4	[Daimyo] strengthens your bonds with\nyour officers: giving them treasures or\ncourt titles, making them kin, and so on.
+06:0226c544	[Daimyo] has 4 subcommands: [Retire],\n[Betroth], [Reward] and [Banish].
+06:0226c590	Right! To win my officers' hearts,\nI shall shower them with rewards!
+06:0226c5d0	Idiot! What good is lavishing\ngifts for no reason!
+06:0226c600	I may not?
+06:0226c610	Of course not!
+06:0226c620	A few days later...
+06:0226c634	Ujizane! I hear you gave\nmy Shiro to Nobuoki!
+06:0226c668	Shiro? Oh, that white hawk... Yes, I\ngave it away. Is something wrong?
+06:0226c6b0	Do not act on your own whims!\nThat was a hawk I treasured!
+06:0226c6f0	What does it matter? It is only one hawk... If\nit wins an officer's heart, it comes cheap.
+06:0226c740	...Hmm. P-perhaps so... B-but...
+06:0226c76c	More to the point, did you\nwant me for something?
+06:0226c790	W-well, yes.\nThe truth is...
+06:0226c7a4	I am thinking of marrying my niece to\nMatsudaira Motoyasu of Okazaki Castle.
+06:0226c7d4	...Your niece?\n...Princess Sena?
+06:0226c7f0	Motoyasu is the former lord of\nour vassal land Mikawa -- able in war, a\nborn general. Whatever it takes, we must\nkeep his heart bound to the Imagawa.
+06:0226c864	Now, watch.
+06:0226c87c	I shall explain the Develop command\nwith an example: developing\nthe land around Sunpu Castle.
+06:0226c8b8	To develop, choose [Deploy] ->\n[Develop] from the strategy commands,\nand go to the development screen.
+06:0226c904	Oh!? Is this not the land around Sunpu Castle?
+06:0226c930	Yes. It shows the castle's domain...\nin other words, the area where\n[Develop] can be carried out.
+06:0226c970	Under [Officers], you choose the officers\nwho take part in the development.
+06:0226c99c	Once they are chosen, pick a\nmagistrate from among them.
+06:0226c9c8	...Magistrate? The one who\nruns the development?
+06:0226c9ec	Just so. If the magistrate lacks ability,\nthe development will be done by halves.
+06:0226ca28	Meaning what?
+06:0226ca3c	Many officers have skills. Depending\non what you develop, the magistrate\nmay need to have a certain skill.
+06:0226cab0	The Farming skill is needed to\nmake high-level rice paddies.
+06:0226cae0	The Commerce skill is needed\nto make high-level towns.
+06:0226cb10	The Building skill is needed\nto make high-level villages.
+06:0226cb40	If the magistrate lacks these skills,\ndevelopment cannot reach the highest level.
+06:0226cb84	Take care: if the daimyo joins a\ndevelopment, he is always the\nmagistrate, and you cannot choose.
+06:0226cbcc	To plan what to develop, choose [Plan].
+06:0226cc04	This is the development planning\nscreen. Move the cursor on the\nmap to choose the tile to develop.
+06:0226cc54	To change the terrain to build,\npress L or R, or tap a terrain\nbutton at the bottom of the screen.
+06:0226ccac	After choosing a place and terrain,\npress the A Button or tap the chosen\ntile, and the plan for that tile is set.
+06:0226cd18	You can plan several tiles. The\nnumbers on the tiles show the order\nin which they will be developed.
+06:0226cd68	Plan the same terrain again on a\ntile that already has a town, village or\nrice paddy, and you can raise its level.
+06:0226cdd8	The higher the terrain's level, the greater the\nincome. The top level is 3. Next, rice paddies.
+06:0226ce24	Paddies can be made only on flat land next to\nmarsh, river or lake, or within 3 tiles of a river\nwith flood control. Fields cannot be made there.
+06:0226cea4	A paddy yields less rice than a field,\nbut its level can be raised. Raise\nit, and it yields more than a field.
+06:0226cf0c	After choosing officers, magistrate\nand plan, choose [OK] to carry it out.
+06:0226cf5c	Something's down there.
+06:0226cf70	A development unit. From now on it will carry\non working by itself until the plan is complete.
+06:0226cfbc	I see! So there is no need to give\norders every month! How very easy.
+06:0226d008	Ujizane! Go and build a\ntown yourself, quickly!
+06:0226d030	What?! Is this not just a tutorial?
+06:0226d060	Fool! In all things, the best\nway to learn is by doing!
+06:0226d090	...I shall do it, then.
+06:0226d0ac	Father!! I, Ujizane, have fully mastered the\ncontrols of the Strategy Screen. Only...
+06:0226d0f0	Only?
+06:0226d0f8	I do not know which commands\nto give, or when to give them.
+06:0226d138	Ha ha ha! I knew you would\nsay that, knowing you!!
+06:0226d174	The very first thing is to secure an\nincome. For that, you develop the land.
+06:0226d1c0	Develop the land?
+06:0226d1d0	Just so. The commands for developing\nthe land are [Develop] and [Build].
+06:0226d210	[Develop] creates development terrain\nsuch as fields and towns within a castle's\ndomain, so that it brings in income.
+06:0226d26c	[Build] is for improving your province:\nbuilding branch castles, repairing\ncastles, flood control and so on.
+06:0226d2bc	Income??? Domain??? Development terrain???
+06:0226d2f8	Ujizane!! Calm yourself.\nI will take you through it\nstep by step. Look at this!
+06:0226d334	Each province has exactly one main castle. Rule\nthe main castle and you rule that province.
+06:0226d37c	Each province has 0 to 3 branch\ncastles. If a province you rule has 2\nor fewer, you may build a new one.
+06:0226d3cc	So a main castle is a castle\nlike this Sunpu Castle, Father!
+06:0226d404	Just so. Main castles and branch\ncastles each have a domain.
+06:0226d434	A main castle's domain reaches 5 tiles\naround it; a branch castle's reaches 3 tiles.
+06:0226d484	Use [Develop] to create development terrain in\nthis domain -- fields, towns, villages and the\nlike -- and gold and rice flow into the castle.
+06:0226d4f0	That sounds fun. Father, let me try it!
+06:0226d520	Now, wait! First, watch how I develop\nthe land, and burn it into your memory.
+06:0226d56c	When the game begins,\nthis screen appears. It is\ncalled the Strategy Screen.
+06:0226d5a8	On the Strategy Screen, each clan gets a\nturn (a chance to give orders) once a month.
+06:0226d5f4	When your turn comes, use\nthe strategy commands\nto run your domain.
+06:0226d638	Strategy commands appear\nwhen you select a castle.
+06:0226d660	Other actions use the guide buttons at\nthe bottom of the screen. The buttons\nthat suit the situation are shown.
+06:0226d6c8	The main guide buttons on the\nStrategy Screen are these 5: Wait,\nOverview, Return, Map OFF and Menu.
+06:0226d714	To end your turn (wait), choose the [Wait]\nguide button. This ends your actions for\nthe month, and time moves on to the next.
+06:0226d784	Note also that strategy\ncommands follow two rules.
+06:0226d7a0	(1) They are given castle by castle.\n(2) Each officer may carry\nout only one per turn.
+06:0226d7ec	Well? Have you grasped\nthe strategy commands?
+06:0226d81c	...Y-yes. More\nor less...
+06:0226d834	Good. Next I shall explain the\ninformation shown on the upper screen.
+06:0226d878	"Prestige" stands for a clan's\nauthority. Put simply, it is the pressure\nyour clan puts on other powers.
+06:0226d8dc	High Prestige brings these benefits: (1)\nplots abroad succeed more often; (2) your\nofficers are more loyal; (3) officers and\nindependent powers surrender more easily.
+06:0226d954	Prestige rises when you win\nbattles, take castles, or through\ndiplomatic ties with other clans.
+06:0226d9a8	So with high Prestige, strategy\nbecomes much easier...?
+06:0226d9d0	Indeed. How to raise your Prestige\nand bring pressure to bear on\nother powers -- that is the key.
+06:0226da20	"Gold", "Rice", "Horse" and "Guns"\nare the supplies stored in that castle.
+06:0226da64	"Men" is the number of soldiers\nstationed in the province. "Hurt"\nare those too badly hurt to fight.
+06:0226dac4	"Defence" is the castle's defence: on\nthe left the current value, on the right\nthe maximum. The higher it is, the more\nturrets and the stronger the gates.
+06:0226db40	"Ofcr" counts the castle's officers,\n"Idle" those who can still act, "Here"\nthose inside, "Out" those acting outside.
+06:0226dbc4	The marks at lower left show whether ronin\nor merchants are staying, a typhoon has\nstruck, the castle is delegated, and so on.
+06:0226dc1c	I see! So when the merchant marker is\nnot shown, I cannot buy kickballs or dogs!
+06:0226dc68	I shall be careful.
+06:0226dc78	You fool! You need never\nbuy kickballs or dogs again!
+06:0226dca8	I may never buy them again...?
+06:0226dcc4	Sunpu Castle... Imagawa Yoshimoto,\nwho dreams of marching on Kyoto,\nwas kept busy running his domain.
+06:0226dd0c	One day... Yoshimoto summoned\nhis heir, Ujizane, to his chambers.
+06:0226dd40	Ujizane! I hear you lose yourself\nin kickball and cockfighting, and\nneglect your letters and your arms!
+06:0226dd90	You are a grown man now. What\ngood comes of nothing but play?
+06:0226ddc0	Never mind your training -- has\nit never occurred to you to help\nyour father in his great work?
+06:0226de04	Please don't scold me so. I, Ujizane,\nalways wish to be of use to you, Father...
+06:0226de5c	...But I have not the faintest idea\nwhat to do. And so, before I know\nit, I am at kickball or cockfighting...
+06:0226deac	You fool!! Mend your ways, or one\nday our domain will be overturned\nand the Imagawa clan destroyed!!
+06:0226df0c	Truly... lamentable...
+06:0226df24	It cannot be helped... I shall teach\nyou the secrets of ruling a domain\nthat I learned from Taigen Sessai.
+06:0226df74	R-really? How very\nkind! Please, please do!
+06:0226dfb0	...Will he manage, I wonder? Very\nwell, we start with the basic steps.
+06:02267f78	Development
+06:02267ed8	Staff
+06:02267fa8	Foreign
+06:02267f90	Corps
+06:02267ec0	Council
+06:02267ee8	Battle
+06:02267f18	Aftermath
+06:02267f10	Glossary
+06:02267ed0	Next
+06:02267f54	Next Scene
+06:02267f24	Prev. Scene
+06:02267f00	Sena
